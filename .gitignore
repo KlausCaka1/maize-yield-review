@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.maize_run_*/
+/reproduced/
+/Maize_Yield_Review_Results.zip
+/source/yields/
+/source/noaa/
+.DS_Store

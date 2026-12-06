@@ -1,0 +1,52 @@
+threshold_pct,protocol,model,bin_left,bin_right,n,mean_p,event_rate
+15,Future years,County history,0,0.1,2711,0.070365978,0.12725931
+15,Future years,County history,0.1,0.2,4346,0.14408561,0.11297745
+15,Future years,County history,0.2,0.3,337,0.23410945,0.14243323
+15,Future years,County history,0.3,0.4,16,0.3307618,0.3125
+15,Future years,Logistic + weather,0,0.1,4202,0.051999984,0.074726321
+15,Future years,Logistic + weather,0.1,0.2,1444,0.12490044,0.32063712
+15,Future years,Logistic + weather,0.2,0.3,365,0.2636171,0.024657534
+15,Future years,Logistic + weather,0.3,0.4,1211,0.33788427,0.048720066
+15,Future years,Logistic + weather,0.4,0.5,149,0.44046056,0.23489933
+15,Future years,Logistic + weather,0.5,0.6,39,0.53004187,0.23076923
+15,Future years,"Boosting, history only",0,0.1,4463,0.069477494,0.079318844
+15,Future years,"Boosting, history only",0.1,0.2,1191,0.11447589,0.35684299
+15,Future years,"Boosting, history only",0.2,0.3,796,0.25829533,0.081658291
+15,Future years,"Boosting, history only",0.3,0.4,946,0.33876211,0.046511628
+15,Future years,"Boosting, history only",0.4,0.5,14,0.40848188,0.071428571
+15,Future years,Boosting + weather,0,0.1,3730,0.055834924,0.068632708
+15,Future years,Boosting + weather,0.1,0.2,1603,0.13887922,0.28758578
+15,Future years,Boosting + weather,0.2,0.3,1227,0.2494077,0.075794621
+15,Future years,Boosting + weather,0.3,0.4,560,0.34309543,0.075
+15,Future years,Boosting + weather,0.4,0.5,203,0.44085778,0.11330049
+15,Future years,Boosting + weather,0.5,0.6,43,0.54859831,0.1627907
+15,Future years,Boosting + weather,0.6,0.7,30,0.63687204,0.2
+15,Future years,Boosting + weather,0.7,0.8,7,0.72911961,0.14285714
+15,Future years,Boosting + weather,0.8,0.9,5,0.83530497,0
+15,Future years,Boosting + weather,0.9,1,2,0.91039222,0
+15,Future years + held-out states,County history,0,0.1,2711,0.070365978,0.12725931
+15,Future years + held-out states,County history,0.1,0.2,4346,0.14408561,0.11297745
+15,Future years + held-out states,County history,0.2,0.3,337,0.23410945,0.14243323
+15,Future years + held-out states,County history,0.3,0.4,16,0.3307618,0.3125
+15,Future years + held-out states,Logistic + weather,0,0.1,4484,0.052144643,0.1088314
+15,Future years + held-out states,Logistic + weather,0.1,0.2,1127,0.1351069,0.25110914
+15,Future years + held-out states,Logistic + weather,0.2,0.3,774,0.24815332,0.045219638
+15,Future years + held-out states,Logistic + weather,0.3,0.4,826,0.34713977,0.066585956
+15,Future years + held-out states,Logistic + weather,0.4,0.5,117,0.43305763,0.051282051
+15,Future years + held-out states,Logistic + weather,0.5,0.6,49,0.5566708,0.26530612
+15,Future years + held-out states,Logistic + weather,0.6,0.7,32,0.64230194,0.25
+15,Future years + held-out states,Logistic + weather,0.7,0.8,1,0.71207535,1
+15,Future years + held-out states,"Boosting, history only",0,0.1,4294,0.064648517,0.11644155
+15,Future years + held-out states,"Boosting, history only",0.1,0.2,1315,0.13062699,0.19011407
+15,Future years + held-out states,"Boosting, history only",0.2,0.3,1040,0.2538183,0.082692308
+15,Future years + held-out states,"Boosting, history only",0.3,0.4,688,0.35112163,0.063953488
+15,Future years + held-out states,"Boosting, history only",0.4,0.5,73,0.42309053,0.12328767
+15,Future years + held-out states,Boosting + weather,0,0.1,3881,0.052653581,0.097912909
+15,Future years + held-out states,Boosting + weather,0.1,0.2,1794,0.14076356,0.2006689
+15,Future years + held-out states,Boosting + weather,0.2,0.3,929,0.24708198,0.08934338
+15,Future years + held-out states,Boosting + weather,0.3,0.4,498,0.34307608,0.052208835
+15,Future years + held-out states,Boosting + weather,0.4,0.5,180,0.44383963,0.10555556
+15,Future years + held-out states,Boosting + weather,0.5,0.6,88,0.53944071,0.10227273
+15,Future years + held-out states,Boosting + weather,0.6,0.7,31,0.64208342,0.32258065
+15,Future years + held-out states,Boosting + weather,0.7,0.8,8,0.75185404,0.125
+15,Future years + held-out states,Boosting + weather,0.8,0.9,1,0.83012073,1

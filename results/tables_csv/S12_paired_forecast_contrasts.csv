@@ -1,0 +1,19 @@
+protocol,model,comparator,metric,delta,lo95,hi95,year_clusters
+Future years,Boosting + weather,County history,average_precision,0.0071768705,-0.017976021,0.071903167,13
+Future years,Boosting + weather,County history,brier,0.012239212,-0.0015503476,0.026485443,13
+Future years,Boosting + weather,County history,cost_per_100,11.916329,-3.4296113,26.861894,13
+Future years,Boosting + weather,Logistic + weather,average_precision,-0.013468182,-0.068010278,0.035378058,13
+Future years,Boosting + weather,Logistic + weather,brier,-0.00081412767,-0.01037814,0.010400012,13
+Future years,Boosting + weather,Logistic + weather,cost_per_100,0.75573549,-6.8676329,8.0499105,13
+Future years,Boosting + weather,"Boosting, history only",average_precision,-0.0081229412,-0.17531585,0.044003382,13
+Future years,Boosting + weather,"Boosting, history only",brier,0.0022383528,-0.0049429897,0.012357207,13
+Future years,Boosting + weather,"Boosting, history only",cost_per_100,1.0391363,-7.2734654,10.09159,13
+Future years + held-out states,Boosting + weather,County history,average_precision,0.0021528844,-0.027065372,0.046865964,13
+Future years + held-out states,Boosting + weather,County history,brier,0.012721364,-0.00076281105,0.027015751,13
+Future years + held-out states,Boosting + weather,County history,cost_per_100,10.472335,-2.29185,23.564426,13
+Future years + held-out states,Boosting + weather,Logistic + weather,average_precision,-0.000331148,-0.045011617,0.047497231,13
+Future years + held-out states,Boosting + weather,Logistic + weather,brier,-0.0016385628,-0.010182086,0.0084890796,13
+Future years + held-out states,Boosting + weather,Logistic + weather,cost_per_100,-1.5519568,-7.7747476,5.3350116,13
+Future years + held-out states,Boosting + weather,"Boosting, history only",average_precision,0.0063456644,-0.056060253,0.048856503,13
+Future years + held-out states,Boosting + weather,"Boosting, history only",brier,0.0021291324,-0.0058526924,0.01317733,13
+Future years + held-out states,Boosting + weather,"Boosting, history only",cost_per_100,3.3198381,-6.558592,16.423015,13

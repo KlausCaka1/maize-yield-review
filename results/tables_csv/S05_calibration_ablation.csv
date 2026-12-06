@@ -1,0 +1,17 @@
+threshold_pct,protocol,model,variant,brier,mean_probability,event_rate
+15,Future years,County history,After calibration or prior,0.1081089,0.12161205,0.11997301
+15,Future years,County history,Before calibration,0.1081089,0.12161205,0.11997301
+15,Future years,Logistic + weather,After calibration or prior,0.12116224,0.13367861,0.11997301
+15,Future years,Logistic + weather,Before calibration,0.12242772,0.14022867,0.11997301
+15,Future years,"Boosting, history only",After calibration or prior,0.11810976,0.13201209,0.11997301
+15,Future years,"Boosting, history only",Before calibration,0.11494357,0.14663907,0.11997301
+15,Future years,Boosting + weather,After calibration or prior,0.12034812,0.14471464,0.11997301
+15,Future years,Boosting + weather,Before calibration,0.11516558,0.12203684,0.11997301
+15,Future years + held-out states,County history,After calibration or prior,0.1081089,0.12161205,0.11997301
+15,Future years + held-out states,County history,Before calibration,0.1081089,0.12161205,0.11997301
+15,Future years + held-out states,Logistic + weather,After calibration or prior,0.12246883,0.13010803,0.11997301
+15,Future years + held-out states,Logistic + weather,Before calibration,0.1251041,0.13539688,0.11997301
+15,Future years + held-out states,"Boosting, history only",After calibration or prior,0.11870114,0.13303692,0.11997301
+15,Future years + held-out states,"Boosting, history only",Before calibration,0.11765273,0.14468455,0.11997301
+15,Future years + held-out states,Boosting + weather,After calibration or prior,0.12083027,0.13648865,0.11997301
+15,Future years + held-out states,Boosting + weather,Before calibration,0.11708954,0.124602,0.11997301

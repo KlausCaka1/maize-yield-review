@@ -1,0 +1,241 @@
+protocol,budget,scenario,metric,policy,comparator,delta_per_100,lo95,hi95,year_clusters
+Future years,0.05,Difficulty and shared errors,system_cost,Expected reviewer benefit,Random,0.27356005,-0.53919487,1.3118132,13
+Future years,0.05,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Random,0.064653171,-0.08456255,0.24509815,13
+Future years,0.05,Difficulty and shared errors,system_cost,Expected reviewer benefit,Probability uncertainty,0.19649123,-0.47025374,0.84244879,13
+Future years,0.05,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.086909582,-0.19763573,0.0011050551,13
+Future years,0.05,Difficulty and shared errors,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.055060729,-0.28792658,0.50030529,13
+Future years,0.05,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.076653171,0.010648779,0.16650796,13
+Future years,0.05,Difficulty and shared errors,system_cost,Expected reviewer benefit,High shortfall probability,0.19649123,-0.4808469,0.80969656,13
+Future years,0.05,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.086909582,-0.19754117,-0.0013361382,13
+Future years,0.05,Perfect reviewer,system_cost,Expected reviewer benefit,Random,-0.46801619,-2.1361016,1.6479926,13
+Future years,0.05,Perfect reviewer,system_missed_events,Expected reviewer benefit,Random,0.047233468,-0.26514972,0.42621312,13
+Future years,0.05,Perfect reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.37786775,-1.1236891,0.22061239,13
+Future years,0.05,Perfect reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.10796221,-0.25924429,0,13
+Future years,0.05,Perfect reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.1754386,-0.34754764,0.89691089,13
+Future years,0.05,Perfect reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.12145749,0.013582365,0.27296386,13
+Future years,0.05,Perfect reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.37786775,-1.1170753,0.19277217,13
+Future years,0.05,Perfect reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.10796221,-0.25924429,0,13
+Future years,0.05,Reference reviewer,system_cost,Expected reviewer benefit,Random,-0.44438596,-1.7462718,1.3078953,13
+Future years,0.05,Reference reviewer,system_missed_events,Expected reviewer benefit,Random,0.052793522,-0.18412312,0.3510562,13
+Future years,0.05,Reference reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.58434548,-1.4477848,0.16442174,13
+Future years,0.05,Reference reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.15654521,-0.32776527,-0.023940654,13
+Future years,0.05,Reference reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.12955466,-0.34754764,0.77365762,13
+Future years,0.05,Reference reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.11066127,0.013310974,0.24564442,13
+Future years,0.05,Reference reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.58434548,-1.4102402,0.11672153,13
+Future years,0.05,Reference reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.15654521,-0.33040414,-0.02605895,13
+Future years,0.05,Uninformative reviewer,system_cost,Expected reviewer benefit,Random,-0.41241565,-1.2790204,0.79075931,13
+Future years,0.05,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Random,0.061133603,-0.084275297,0.24754195,13
+Future years,0.05,Uninformative reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.86369771,-1.9626083,0.16337125,13
+Future years,0.05,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.2294197,-0.4445577,-0.041749108,13
+Future years,0.05,Uninformative reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.067476383,-0.36024555,0.62233919,13
+Future years,0.05,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.094466937,0.013310974,0.2047229,13
+Future years,0.05,Uninformative reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.86369771,-1.9152182,0.12291694,13
+Future years,0.05,Uninformative reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.2294197,-0.4455811,-0.054589149,13
+Future years,0.05,Weaker reviewer,system_cost,Expected reviewer benefit,Random,-0.42631579,-1.4638884,1.0389971,13
+Future years,0.05,Weaker reviewer,system_missed_events,Expected reviewer benefit,Random,0.056963563,-0.12168766,0.30007757,13
+Future years,0.05,Weaker reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.74224022,-1.7288579,0.16734218,13
+Future years,0.05,Weaker reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.19298246,-0.38599398,-0.03836715,13
+Future years,0.05,Weaker reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.094466937,-0.35831861,0.68395757,13
+Future years,0.05,Weaker reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.1025641,0.013310974,0.22519519,13
+Future years,0.05,Weaker reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.74224022,-1.6828264,0.11614786,13
+Future years,0.05,Weaker reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.19298246,-0.39084976,-0.042060025,13
+Future years,0.1,Difficulty and shared errors,system_cost,Expected reviewer benefit,Random,0.22694737,-1.0850238,1.5852769,13
+Future years,0.1,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Random,0.036556005,-0.24004636,0.31299133,13
+Future years,0.1,Difficulty and shared errors,system_cost,Expected reviewer benefit,Probability uncertainty,0.73576248,-0.69795569,2.1260272,13
+Future years,0.1,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.13603239,-0.34061372,0.010430625,13
+Future years,0.1,Difficulty and shared errors,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.072334683,-0.29084667,0.48199272,13
+Future years,0.1,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.1074224,0.02203082,0.2198668,13
+Future years,0.1,Difficulty and shared errors,system_cost,Expected reviewer benefit,High shortfall probability,0.65047233,-0.74903466,2.0326081,13
+Future years,0.1,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.14574899,-0.35043931,0.0096122077,13
+Future years,0.1,Perfect reviewer,system_cost,Expected reviewer benefit,Random,-1.9773279,-4.4522856,0.90148359,13
+Future years,0.1,Perfect reviewer,system_missed_events,Expected reviewer benefit,Random,-0.18947368,-0.62733632,0.33886561,13
+Future years,0.1,Perfect reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.47233468,-1.9112765,0.66820592,13
+Future years,0.1,Perfect reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.2294197,-0.50822717,0,13
+Future years,0.1,Perfect reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.04048583,-0.33558516,0.45821478,13
+Future years,0.1,Perfect reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.12145749,0.026668715,0.2521474,13
+Future years,0.1,Perfect reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.52631579,-1.9136269,0.63354353,13
+Future years,0.1,Perfect reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.2294197,-0.50822717,0,13
+Future years,0.1,Reference reviewer,system_cost,Expected reviewer benefit,Random,-1.6130094,-3.3755528,0.67639918,13
+Future years,0.1,Reference reviewer,system_missed_events,Expected reviewer benefit,Random,-0.10375169,-0.4321439,0.29382293,13
+Future years,0.1,Reference reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.65587045,-2.1398113,0.62478038,13
+Future years,0.1,Reference reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.27260459,-0.59141283,-0.042719678,13
+Future years,0.1,Reference reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.0634278,-0.31758054,0.50322189,13
+Future years,0.1,Reference reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.1268556,0.029125805,0.25338561,13
+Future years,0.1,Reference reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.75573549,-2.2176847,0.62389274,13
+Future years,0.1,Reference reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.28340081,-0.5945286,-0.049673822,13
+Future years,0.1,Uninformative reviewer,system_cost,Expected reviewer benefit,Random,-1.120108,-2.2936884,0.4542206,13
+Future years,0.1,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Random,0.024831309,-0.22897237,0.30649339,13
+Future years,0.1,Uninformative reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.90418354,-2.4845863,0.63593808,13
+Future years,0.1,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.33738192,-0.66652808,-0.067426853,13
+Future years,0.1,Uninformative reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.094466937,-0.36186071,0.61114527,13
+Future years,0.1,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.13495277,0.026227167,0.27717705,13
+Future years,0.1,Uninformative reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-1.0661269,-2.7856927,0.61313813,13
+Future years,0.1,Uninformative reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.36437247,-0.70463316,-0.0744559,13
+Future years,0.1,Weaker reviewer,system_cost,Expected reviewer benefit,Random,-1.334413,-2.726189,0.52137577,13
+Future years,0.1,Weaker reviewer,system_missed_events,Expected reviewer benefit,Random,-0.039460189,-0.33414222,0.28996221,13
+Future years,0.1,Weaker reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.79622132,-2.3258959,0.62793212,13
+Future years,0.1,Weaker reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.30499325,-0.64677588,-0.058448751,13
+Future years,0.1,Weaker reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.08097166,-0.34120895,0.54445207,13
+Future years,0.1,Weaker reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.13090418,0.030755289,0.26043646,13
+Future years,0.1,Weaker reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.93117409,-2.5507317,0.59061312,13
+Future years,0.1,Weaker reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.32388664,-0.65528851,-0.066223388,13
+Future years,0.2,Difficulty and shared errors,system_cost,Expected reviewer benefit,Random,0.737722,-0.91555797,2.9114882,13
+Future years,0.2,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Random,0.093133603,-0.26665484,0.51973805,13
+Future years,0.2,Difficulty and shared errors,system_cost,Expected reviewer benefit,Probability uncertainty,1.5711201,-0.094808844,3.5122593,13
+Future years,0.2,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.2048583,-0.39370442,-0.02980184,13
+Future years,0.2,Difficulty and shared errors,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.0008097166,-0.5141862,0.52452317,13
+Future years,0.2,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.15195682,0.025838761,0.29110565,13
+Future years,0.2,Difficulty and shared errors,system_cost,Expected reviewer benefit,High shortfall probability,1.5524966,-0.13454394,3.4860334,13
+Future years,0.2,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.20728745,-0.39627452,-0.031486957,13
+Future years,0.2,Perfect reviewer,system_cost,Expected reviewer benefit,Random,-3.1325236,-6.6328399,1.1947686,13
+Future years,0.2,Perfect reviewer,system_missed_events,Expected reviewer benefit,Random,-0.31605938,-0.8939893,0.4170758,13
+Future years,0.2,Perfect reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.04048583,-1.0440146,1.1435865,13
+Future years,0.2,Perfect reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.29689609,-0.6501022,-0.041115611,13
+Future years,0.2,Perfect reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.31039136,-0.87517746,0.095537353,13
+Future years,0.2,Perfect reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.10796221,0.013756956,0.21537207,13
+Future years,0.2,Perfect reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.053981107,-1.0476605,1.1432413,13
+Future years,0.2,Perfect reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.29689609,-0.6501022,-0.041115611,13
+Future years,0.2,Reference reviewer,system_cost,Expected reviewer benefit,Random,-2.4793657,-4.7114952,0.79151929,13
+Future years,0.2,Reference reviewer,system_missed_events,Expected reviewer benefit,Random,-0.16237517,-0.57925353,0.41229231,13
+Future years,0.2,Reference reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.39608637,-1.883223,1.2012779,13
+Future years,0.2,Reference reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.3805668,-0.7226366,-0.10061844,13
+Future years,0.2,Reference reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.11538462,-0.72220986,0.45017929,13
+Future years,0.2,Reference reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.15384615,0.030496004,0.2857365,13
+Future years,0.2,Reference reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.42105263,-1.9555419,1.2007383,13
+Future years,0.2,Reference reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.38326586,-0.72813596,-0.10062853,13
+Future years,0.2,Uninformative reviewer,system_cost,Expected reviewer benefit,Random,-1.5956815,-3.5200573,1.1943462,13
+Future years,0.2,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Random,0.068151147,-0.35098647,0.61971758,13
+Future years,0.2,Uninformative reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.87719298,-3.1319321,1.4676069,13
+Future years,0.2,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.50607287,-0.91363508,-0.13044794,13
+Future years,0.2,Uninformative reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.14844804,-0.63831198,1.0769682,13
+Future years,0.2,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.22267206,0.033297372,0.45501078,13
+Future years,0.2,Uninformative reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.91767881,-3.2881311,1.4674712,13
+Future years,0.2,Uninformative reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.51282051,-0.92933939,-0.13044794,13
+Future years,0.2,Weaker reviewer,system_cost,Expected reviewer benefit,Random,-1.979892,-3.8813172,0.95893696,13
+Future years,0.2,Weaker reviewer,system_missed_events,Expected reviewer benefit,Random,-0.047112011,-0.43486109,0.4673887,13
+Future years,0.2,Weaker reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.66801619,-2.5799927,1.3253171,13
+Future years,0.2,Weaker reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.44331984,-0.80070113,-0.12206478,13
+Future years,0.2,Weaker reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,0.033738192,-0.65903137,0.78916916,13
+Future years,0.2,Weaker reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.18825911,0.027303845,0.36738974,13
+Future years,0.2,Weaker reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.70175439,-2.6817283,1.3253171,13
+Future years,0.2,Weaker reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.44804318,-0.80575285,-0.12206478,13
+Future years + held-out states,0.05,Difficulty and shared errors,system_cost,Expected reviewer benefit,Random,0.34157625,-0.20485691,0.86591916,13
+Future years + held-out states,0.05,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Random,0.074423752,-0.014752126,0.18349753,13
+Future years + held-out states,0.05,Difficulty and shared errors,system_cost,Expected reviewer benefit,Probability uncertainty,0.44048583,-0.45751754,1.1516786,13
+Future years + held-out states,0.05,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.10202429,-0.24869027,-0.013255858,13
+Future years + held-out states,0.05,Difficulty and shared errors,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.27044534,-0.5677587,0.0083509831,13
+Future years + held-out states,0.05,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.031848853,0,0.074236055,13
+Future years + held-out states,0.05,Difficulty and shared errors,system_cost,Expected reviewer benefit,High shortfall probability,0.33387314,-0.56168919,1.0972179,13
+Future years + held-out states,0.05,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.11417004,-0.26156016,-0.017728555,13
+Future years + held-out states,0.05,Perfect reviewer,system_cost,Expected reviewer benefit,Random,-1.0053981,-2.3206672,-0.070231964,13
+Future years + held-out states,0.05,Perfect reviewer,system_missed_events,Expected reviewer benefit,Random,-0.070445344,-0.33620712,0.11161528,13
+Future years + held-out states,0.05,Perfect reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.10796221,-1.1246597,0.56352749,13
+Future years + held-out states,0.05,Perfect reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.13495277,-0.34571943,-0.013125603,13
+Future years + held-out states,0.05,Perfect reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.39136302,-0.73351074,-0.082126011,13
+Future years + held-out states,0.05,Perfect reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.026990553,0,0.068355039,13
+Future years + held-out states,0.05,Perfect reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.1754386,-1.1649153,0.49956441,13
+Future years + held-out states,0.05,Perfect reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.13495277,-0.34571943,-0.013125603,13
+Future years + held-out states,0.05,Reference reviewer,system_cost,Expected reviewer benefit,Random,-0.82117409,-1.7485112,-0.1082118,13
+Future years + held-out states,0.05,Reference reviewer,system_missed_events,Expected reviewer benefit,Random,-0.027098516,-0.19895708,0.10974857,13
+Future years + held-out states,0.05,Reference reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.24561404,-1.2318444,0.47405593,13
+Future years + held-out states,0.05,Reference reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.16734143,-0.37274933,-0.039931999,13
+Future years + held-out states,0.05,Reference reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.36842105,-0.72656928,-0.043631828,13
+Future years + held-out states,0.05,Reference reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.032388664,0,0.07257848,13
+Future years + held-out states,0.05,Reference reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.37044534,-1.3627639,0.4134027,13
+Future years + held-out states,0.05,Reference reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.18083671,-0.38015342,-0.052129661,13
+Future years + held-out states,0.05,Uninformative reviewer,system_cost,Expected reviewer benefit,Random,-0.57192982,-1.0954959,-0.10272684,13
+Future years + held-out states,0.05,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Random,0.037921727,-0.040222691,0.11857661,13
+Future years + held-out states,0.05,Uninformative reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.43184885,-1.4961751,0.41559329,13
+Future years + held-out states,0.05,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.21592443,-0.43461589,-0.059550021,13
+Future years + held-out states,0.05,Uninformative reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.33738192,-0.70968058,0.013412377,13
+Future years + held-out states,0.05,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.04048583,0,0.09356518,13
+Future years + held-out states,0.05,Uninformative reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.634278,-1.749086,0.35995204,13
+Future years + held-out states,0.05,Uninformative reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.24966262,-0.45928238,-0.076702312,13
+Future years + held-out states,0.05,Weaker reviewer,system_cost,Expected reviewer benefit,Random,-0.6802969,-1.3497045,-0.10821811,13
+Future years + held-out states,0.05,Weaker reviewer,system_missed_events,Expected reviewer benefit,Random,0.0054116059,-0.10881983,0.10595644,13
+Future years + held-out states,0.05,Weaker reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,-0.35087719,-1.3063341,0.43961957,13
+Future years + held-out states,0.05,Weaker reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.19163293,-0.40136849,-0.049789503,13
+Future years + held-out states,0.05,Weaker reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.35087719,-0.71284532,-0.020113745,13
+Future years + held-out states,0.05,Weaker reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.036437247,0,0.082641862,13
+Future years + held-out states,0.05,Weaker reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.51956815,-1.5308804,0.379281,13
+Future years + held-out states,0.05,Weaker reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.21524966,-0.42023545,-0.063505883,13
+Future years + held-out states,0.1,Difficulty and shared errors,system_cost,Expected reviewer benefit,Random,0.48746019,-0.37219994,1.2918637,13
+Future years + held-out states,0.1,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Random,0.057824561,-0.10401844,0.21524716,13
+Future years + held-out states,0.1,Difficulty and shared errors,system_cost,Expected reviewer benefit,Probability uncertainty,1.5330634,0.55766681,2.5997663,13
+Future years + held-out states,0.1,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.094466937,-0.16683185,-0.032084079,13
+Future years + held-out states,0.1,Difficulty and shared errors,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.19784076,-0.65437571,0.3948529,13
+Future years + held-out states,0.1,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.099055331,0.033109958,0.20556783,13
+Future years + held-out states,0.1,Difficulty and shared errors,system_cost,Expected reviewer benefit,High shortfall probability,1.277193,0.26412013,2.4407369,13
+Future years + held-out states,0.1,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.12361673,-0.21534855,-0.039667449,13
+Future years + held-out states,0.1,Perfect reviewer,system_cost,Expected reviewer benefit,Random,-2.2248313,-4.2375178,-0.67384724,13
+Future years + held-out states,0.1,Perfect reviewer,system_missed_events,Expected reviewer benefit,Random,-0.24696356,-0.67415431,0.070758167,13
+Future years + held-out states,0.1,Perfect reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,0.66126856,-0.027174867,1.5173395,13
+Future years + held-out states,0.1,Perfect reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.13495277,-0.24642688,-0.040864037,13
+Future years + held-out states,0.1,Perfect reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.31039136,-0.80526328,0.38397251,13
+Future years + held-out states,0.1,Perfect reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.10796221,0.026513421,0.23625604,13
+Future years + held-out states,0.1,Perfect reviewer,system_cost,Expected reviewer benefit,High shortfall probability,0.49932524,-0.24108394,1.3831055,13
+Future years + held-out states,0.1,Perfect reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.13495277,-0.24642688,-0.040864037,13
+Future years + held-out states,0.1,Reference reviewer,system_cost,Expected reviewer benefit,Random,-1.8605128,-3.3095979,-0.65308113,13
+Future years + held-out states,0.1,Reference reviewer,system_missed_events,Expected reviewer benefit,Random,-0.16124157,-0.43822827,0.064219661,13
+Future years + held-out states,0.1,Reference reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,0.43184885,-0.36293428,1.3744684,13
+Future years + held-out states,0.1,Reference reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.18893387,-0.31617622,-0.075467385,13
+Future years + held-out states,0.1,Reference reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.27597841,-0.79499442,0.44288774,13
+Future years + held-out states,0.1,Reference reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.11605938,0.037028115,0.24709933,13
+Future years + held-out states,0.1,Reference reviewer,system_cost,Expected reviewer benefit,High shortfall probability,0.13225371,-0.95738595,1.2417766,13
+Future years + held-out states,0.1,Reference reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.22132254,-0.36507559,-0.098566603,13
+Future years + held-out states,0.1,Uninformative reviewer,system_cost,Expected reviewer benefit,Random,-1.3676113,-2.144117,-0.56143532,13
+Future years + held-out states,0.1,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Random,-0.03265857,-0.16838643,0.11281142,13
+Future years + held-out states,0.1,Uninformative reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,0.12145749,-1.0599009,1.3846013,13
+Future years + held-out states,0.1,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.26990553,-0.5086668,-0.071472593,13
+Future years + held-out states,0.1,Uninformative reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.2294197,-0.80687164,0.52482924,13
+Future years + held-out states,0.1,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.12820513,0.044698841,0.26348725,13
+Future years + held-out states,0.1,Uninformative reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.36437247,-2.0813121,1.2655918,13
+Future years + held-out states,0.1,Uninformative reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.35087719,-0.6440511,-0.089388574,13
+Future years + held-out states,0.1,Weaker reviewer,system_cost,Expected reviewer benefit,Random,-1.5819163,-2.596989,-0.64220208,13
+Future years + held-out states,0.1,Weaker reviewer,system_missed_events,Expected reviewer benefit,Random,-0.096950067,-0.28296997,0.086793493,13
+Future years + held-out states,0.1,Weaker reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,0.25641026,-0.77169346,1.3896696,13
+Future years + held-out states,0.1,Weaker reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.2294197,-0.40326584,-0.075877386,13
+Future years + held-out states,0.1,Weaker reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.24966262,-0.80134799,0.4802242,13
+Future years + held-out states,0.1,Weaker reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.12213225,0.040357509,0.25121432,13
+Future years + held-out states,0.1,Weaker reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.14844804,-1.5407683,1.2863651,13
+Future years + held-out states,0.1,Weaker reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.28609987,-0.50200712,-0.099515653,13
+Future years + held-out states,0.2,Difficulty and shared errors,system_cost,Expected reviewer benefit,Random,0.4860081,-1.3394966,2.5309221,13
+Future years + held-out states,0.2,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Random,0.0047665317,-0.36520113,0.42983468,13
+Future years + held-out states,0.2,Difficulty and shared errors,system_cost,Expected reviewer benefit,Probability uncertainty,2.4426451,0.94613414,4.1090746,13
+Future years + held-out states,0.2,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.19433198,-0.32946692,-0.072159557,13
+Future years + held-out states,0.2,Difficulty and shared errors,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.79217274,-1.3182506,-0.29942722,13
+Future years + held-out states,0.2,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.05802969,0.010438728,0.12665006,13
+Future years + held-out states,0.2,Difficulty and shared errors,system_cost,Expected reviewer benefit,High shortfall probability,2.2933873,0.76611507,3.950284,13
+Future years + held-out states,0.2,Difficulty and shared errors,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.21133603,-0.36482284,-0.073815287,13
+Future years + held-out states,0.2,Perfect reviewer,system_cost,Expected reviewer benefit,Random,-4.125776,-8.5515749,-0.98782164,13
+Future years + held-out states,0.2,Perfect reviewer,system_missed_events,Expected reviewer benefit,Random,-0.4734143,-1.3397962,0.14193839,13
+Future years + held-out states,0.2,Perfect reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,1.2145749,0.12475866,2.278322,13
+Future years + held-out states,0.2,Perfect reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.20242915,-0.36555547,-0.069377922,13
+Future years + held-out states,0.2,Perfect reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.82321188,-1.4418714,-0.24513948,13
+Future years + held-out states,0.2,Perfect reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.10796221,0.013442126,0.22719197,13
+Future years + held-out states,0.2,Perfect reviewer,system_cost,Expected reviewer benefit,High shortfall probability,1.120108,-0.027065044,2.2526831,13
+Future years + held-out states,0.2,Perfect reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.20242915,-0.36555547,-0.069377922,13
+Future years + held-out states,0.2,Reference reviewer,system_cost,Expected reviewer benefit,Random,-3.6905668,-7.074904,-1.1519569,13
+Future years + held-out states,0.2,Reference reviewer,system_missed_events,Expected reviewer benefit,Random,-0.37101215,-1.0022417,0.12045735,13
+Future years + held-out states,0.2,Reference reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,0.75573549,-0.36376307,2.020399,13
+Future years + held-out states,0.2,Reference reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.31039136,-0.52925673,-0.11625776,13
+Future years + held-out states,0.2,Reference reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.8805668,-1.5013766,-0.28835007,13
+Future years + held-out states,0.2,Reference reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.094466937,0.016059581,0.19790883,13
+Future years + held-out states,0.2,Reference reviewer,system_cost,Expected reviewer benefit,High shortfall probability,0.58097166,-0.74030075,1.9621664,13
+Future years + held-out states,0.2,Reference reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.32928475,-0.55431064,-0.12212144,13
+Future years + held-out states,0.2,Uninformative reviewer,system_cost,Expected reviewer benefit,Random,-3.1017544,-5.25346,-1.3038543,13
+Future years + held-out states,0.2,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Random,-0.21740891,-0.53440571,0.12010613,13
+Future years + held-out states,0.2,Uninformative reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,0.13495277,-1.4178418,1.7983085,13
+Future years + held-out states,0.2,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.47233468,-0.86927821,-0.13915528,13
+Future years + held-out states,0.2,Uninformative reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.95816464,-1.6289711,-0.34025443,13
+Future years + held-out states,0.2,Uninformative reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.074224022,0.013548116,0.15617517,13
+Future years + held-out states,0.2,Uninformative reviewer,system_cost,Expected reviewer benefit,High shortfall probability,-0.14844804,-2.0885131,1.7100948,13
+Future years + held-out states,0.2,Uninformative reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.51956815,-0.95404767,-0.14097771,13
+Future years + held-out states,0.2,Weaker reviewer,system_cost,Expected reviewer benefit,Random,-3.3577598,-5.9995698,-1.2622185,13
+Future years + held-out states,0.2,Weaker reviewer,system_missed_events,Expected reviewer benefit,Random,-0.29421053,-0.74376968,0.12581715,13
+Future years + held-out states,0.2,Weaker reviewer,system_cost,Expected reviewer benefit,Probability uncertainty,0.4048583,-0.96496486,1.9034685,13
+Future years + held-out states,0.2,Weaker reviewer,system_missed_events,Expected reviewer benefit,Probability uncertainty,-0.39136302,-0.68071387,-0.13048958,13
+Future years + held-out states,0.2,Weaker reviewer,system_cost,Expected reviewer benefit,Decision-boundary uncertainty,-0.92442645,-1.5736718,-0.3190981,13
+Future years + held-out states,0.2,Weaker reviewer,system_missed_events,Expected reviewer benefit,Decision-boundary uncertainty,0.084345479,0.017253683,0.18119309,13
+Future years + held-out states,0.2,Weaker reviewer,system_cost,Expected reviewer benefit,High shortfall probability,0.16869096,-1.4973046,1.7919849,13
+Future years + held-out states,0.2,Weaker reviewer,system_missed_events,Expected reviewer benefit,High shortfall probability,-0.42442645,-0.74457288,-0.14097728,13

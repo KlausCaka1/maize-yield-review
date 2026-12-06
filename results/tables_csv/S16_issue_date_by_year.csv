@@ -1,0 +1,105 @@
+protocol,model,issue_date,year,n,event_rate,brier,average_precision
+Future years,Logistic + weather,1 August; April–June,2012,616,0.66720779,0.52277194,0.73485962
+Future years,Logistic + weather,1 August; April–June,2013,593,0.070826307,0.13959067,0.13441137
+Future years,Logistic + weather,1 August; April–June,2014,618,0.024271845,0.10747901,0.041583931
+Future years,Logistic + weather,1 August; April–June,2015,589,0.096774194,0.13809476,0.23859682
+Future years,Logistic + weather,1 August; April–June,2016,598,0.055183946,0.053423267,0.045692539
+Future years,Logistic + weather,1 August; April–June,2017,595,0.038655462,0.03773352,0.029108425
+Future years,Logistic + weather,1 August; April–June,2018,548,0.02919708,0.030763393,0.037917585
+Future years,Logistic + weather,1 August; April–June,2019,497,0.12273642,0.1161723,0.13885947
+Future years,Logistic + weather,1 August; April–June,2020,627,0.063795853,0.059664934,0.089243474
+Future years,Logistic + weather,1 August; April–June,2021,526,0.11787072,0.11051214,0.067007423
+Future years,Logistic + weather,1 August; April–June,2022,590,0.12711864,0.10977565,0.19966563
+Future years,Logistic + weather,1 August; April–June,2023,540,0.02962963,0.036459602,0.039402012
+Future years,Logistic + weather,1 August; April–June,2024,473,0.080338266,0.076655272,0.08249279
+Future years,Logistic + weather,10 August; April–July,2012,616,0.66720779,0.52557328,0.65276707
+Future years,Logistic + weather,10 August; April–July,2013,593,0.070826307,0.15256986,0.12270313
+Future years,Logistic + weather,10 August; April–July,2014,618,0.024271845,0.093060995,0.046831052
+Future years,Logistic + weather,10 August; April–July,2015,589,0.096774194,0.10686747,0.072238548
+Future years,Logistic + weather,10 August; April–July,2016,598,0.055183946,0.052113613,0.11693634
+Future years,Logistic + weather,10 August; April–July,2017,595,0.038655462,0.03744004,0.2720249
+Future years,Logistic + weather,10 August; April–July,2018,548,0.02919708,0.02935183,0.033936577
+Future years,Logistic + weather,10 August; April–July,2019,497,0.12273642,0.11359857,0.19059793
+Future years,Logistic + weather,10 August; April–July,2020,627,0.063795853,0.05733013,0.20424068
+Future years,Logistic + weather,10 August; April–July,2021,526,0.11787072,0.099418999,0.4744534
+Future years,Logistic + weather,10 August; April–July,2022,590,0.12711864,0.10260206,0.32748918
+Future years,Logistic + weather,10 August; April–July,2023,540,0.02962963,0.045719156,0.043086032
+Future years,Logistic + weather,10 August; April–July,2024,473,0.080338266,0.073154084,0.15019713
+Future years,Boosting + weather,1 August; April–June,2012,616,0.66720779,0.52947168,0.61988344
+Future years,Boosting + weather,1 August; April–June,2013,593,0.070826307,0.13009989,0.21565467
+Future years,Boosting + weather,1 August; April–June,2014,618,0.024271845,0.10075958,0.14325194
+Future years,Boosting + weather,1 August; April–June,2015,589,0.096774194,0.1052429,0.12933719
+Future years,Boosting + weather,1 August; April–June,2016,598,0.055183946,0.06344233,0.072204929
+Future years,Boosting + weather,1 August; April–June,2017,595,0.038655462,0.037642685,0.080628126
+Future years,Boosting + weather,1 August; April–June,2018,548,0.02919708,0.029178458,0.14616881
+Future years,Boosting + weather,1 August; April–June,2019,497,0.12273642,0.11444202,0.21729646
+Future years,Boosting + weather,1 August; April–June,2020,627,0.063795853,0.060413114,0.082668361
+Future years,Boosting + weather,1 August; April–June,2021,526,0.11787072,0.082718595,0.56192224
+Future years,Boosting + weather,1 August; April–June,2022,590,0.12711864,0.11641786,0.18939615
+Future years,Boosting + weather,1 August; April–June,2023,540,0.02962963,0.08541286,0.050089669
+Future years,Boosting + weather,1 August; April–June,2024,473,0.080338266,0.073607575,0.11149521
+Future years,Boosting + weather,10 August; April–July,2012,616,0.66720779,0.47669868,0.73564053
+Future years,Boosting + weather,10 August; April–July,2013,593,0.070826307,0.18906203,0.17059373
+Future years,Boosting + weather,10 August; April–July,2014,618,0.024271845,0.074123147,0.04732541
+Future years,Boosting + weather,10 August; April–July,2015,589,0.096774194,0.11172088,0.11956509
+Future years,Boosting + weather,10 August; April–July,2016,598,0.055183946,0.050379143,0.1596324
+Future years,Boosting + weather,10 August; April–July,2017,595,0.038655462,0.036820791,0.16214288
+Future years,Boosting + weather,10 August; April–July,2018,548,0.02919708,0.02866544,0.094935244
+Future years,Boosting + weather,10 August; April–July,2019,497,0.12273642,0.11198347,0.23139455
+Future years,Boosting + weather,10 August; April–July,2020,627,0.063795853,0.055019559,0.24310156
+Future years,Boosting + weather,10 August; April–July,2021,526,0.11787072,0.064189023,0.63096393
+Future years,Boosting + weather,10 August; April–July,2022,590,0.12711864,0.10639302,0.30401578
+Future years,Boosting + weather,10 August; April–July,2023,540,0.02962963,0.091049171,0.057129103
+Future years,Boosting + weather,10 August; April–July,2024,473,0.080338266,0.070895619,0.22574132
+Future years + held-out states,Logistic + weather,1 August; April–June,2012,616,0.66720779,0.53561679,0.6152945
+Future years + held-out states,Logistic + weather,1 August; April–June,2013,593,0.070826307,0.13225055,0.088431755
+Future years + held-out states,Logistic + weather,1 August; April–June,2014,618,0.024271845,0.10933303,0.026969267
+Future years + held-out states,Logistic + weather,1 August; April–June,2015,589,0.096774194,0.12742149,0.23507313
+Future years + held-out states,Logistic + weather,1 August; April–June,2016,598,0.055183946,0.052795898,0.06218657
+Future years + held-out states,Logistic + weather,1 August; April–June,2017,595,0.038655462,0.037744612,0.028340864
+Future years + held-out states,Logistic + weather,1 August; April–June,2018,548,0.02919708,0.031823,0.070754029
+Future years + held-out states,Logistic + weather,1 August; April–June,2019,497,0.12273642,0.11706406,0.1175749
+Future years + held-out states,Logistic + weather,1 August; April–June,2020,627,0.063795853,0.060491728,0.0542313
+Future years + held-out states,Logistic + weather,1 August; April–June,2021,526,0.11787072,0.11064041,0.069273061
+Future years + held-out states,Logistic + weather,1 August; April–June,2022,590,0.12711864,0.11717329,0.11764903
+Future years + held-out states,Logistic + weather,1 August; April–June,2023,540,0.02962963,0.046496499,0.025755355
+Future years + held-out states,Logistic + weather,1 August; April–June,2024,473,0.080338266,0.077156627,0.075989744
+Future years + held-out states,Logistic + weather,10 August; April–July,2012,616,0.66720779,0.53795756,0.62375031
+Future years + held-out states,Logistic + weather,10 August; April–July,2013,593,0.070826307,0.14957575,0.13470421
+Future years + held-out states,Logistic + weather,10 August; April–July,2014,618,0.024271845,0.086683145,0.040310261
+Future years + held-out states,Logistic + weather,10 August; April–July,2015,589,0.096774194,0.11712256,0.072352866
+Future years + held-out states,Logistic + weather,10 August; April–July,2016,598,0.055183946,0.053085439,0.049823927
+Future years + held-out states,Logistic + weather,10 August; April–July,2017,595,0.038655462,0.034652214,0.37996053
+Future years + held-out states,Logistic + weather,10 August; April–July,2018,548,0.02919708,0.029631343,0.053460575
+Future years + held-out states,Logistic + weather,10 August; April–July,2019,497,0.12273642,0.11559667,0.13081468
+Future years + held-out states,Logistic + weather,10 August; April–July,2020,627,0.063795853,0.056056169,0.26710893
+Future years + held-out states,Logistic + weather,10 August; April–July,2021,526,0.11787072,0.099702094,0.43573995
+Future years + held-out states,Logistic + weather,10 August; April–July,2022,590,0.12711864,0.10240593,0.34779024
+Future years + held-out states,Logistic + weather,10 August; April–July,2023,540,0.02962963,0.05005455,0.033193032
+Future years + held-out states,Logistic + weather,10 August; April–July,2024,473,0.080338266,0.076606806,0.13059905
+Future years + held-out states,Boosting + weather,1 August; April–June,2012,616,0.66720779,0.55314533,0.62337251
+Future years + held-out states,Boosting + weather,1 August; April–June,2013,593,0.070826307,0.14544695,0.18118026
+Future years + held-out states,Boosting + weather,1 August; April–June,2014,618,0.024271845,0.084564466,0.021611139
+Future years + held-out states,Boosting + weather,1 August; April–June,2015,589,0.096774194,0.094354465,0.23486956
+Future years + held-out states,Boosting + weather,1 August; April–June,2016,598,0.055183946,0.059993826,0.072664451
+Future years + held-out states,Boosting + weather,1 August; April–June,2017,595,0.038655462,0.037025995,0.093258036
+Future years + held-out states,Boosting + weather,1 August; April–June,2018,548,0.02919708,0.030140135,0.038308729
+Future years + held-out states,Boosting + weather,1 August; April–June,2019,497,0.12273642,0.11606114,0.17386698
+Future years + held-out states,Boosting + weather,1 August; April–June,2020,627,0.063795853,0.057899378,0.16774873
+Future years + held-out states,Boosting + weather,1 August; April–June,2021,526,0.11787072,0.092844884,0.51923581
+Future years + held-out states,Boosting + weather,1 August; April–June,2022,590,0.12711864,0.10867013,0.22458106
+Future years + held-out states,Boosting + weather,1 August; April–June,2023,540,0.02962963,0.079194448,0.036048559
+Future years + held-out states,Boosting + weather,1 August; April–June,2024,473,0.080338266,0.076962891,0.094099052
+Future years + held-out states,Boosting + weather,10 August; April–July,2012,616,0.66720779,0.47502512,0.64465591
+Future years + held-out states,Boosting + weather,10 August; April–July,2013,593,0.070826307,0.15780394,0.16495584
+Future years + held-out states,Boosting + weather,10 August; April–July,2014,618,0.024271845,0.067361695,0.04379265
+Future years + held-out states,Boosting + weather,10 August; April–July,2015,589,0.096774194,0.10011058,0.13518051
+Future years + held-out states,Boosting + weather,10 August; April–July,2016,598,0.055183946,0.05144767,0.12435596
+Future years + held-out states,Boosting + weather,10 August; April–July,2017,595,0.038655462,0.034762857,0.3083365
+Future years + held-out states,Boosting + weather,10 August; April–July,2018,548,0.02919708,0.029469876,0.062643706
+Future years + held-out states,Boosting + weather,10 August; April–July,2019,497,0.12273642,0.11421339,0.22529531
+Future years + held-out states,Boosting + weather,10 August; April–July,2020,627,0.063795853,0.051570423,0.33056548
+Future years + held-out states,Boosting + weather,10 August; April–July,2021,526,0.11787072,0.078621551,0.53257383
+Future years + held-out states,Boosting + weather,10 August; April–July,2022,590,0.12711864,0.10541676,0.33395545
+Future years + held-out states,Boosting + weather,10 August; April–July,2023,540,0.02962963,0.079406481,0.034822227
+Future years + held-out states,Boosting + weather,10 August; April–July,2024,473,0.080338266,0.073030244,0.16155137

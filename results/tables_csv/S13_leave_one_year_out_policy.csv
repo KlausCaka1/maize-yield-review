@@ -1,0 +1,1561 @@
+protocol,budget,scenario,left_out_year,comparator,delta_cost_per_100
+Future years,0.05,Difficulty and shared errors,2012,Random,-0.12214895
+Future years,0.05,Difficulty and shared errors,2013,Random,0.25973889
+Future years,0.05,Difficulty and shared errors,2014,Random,0.25542992
+Future years,0.05,Difficulty and shared errors,2015,Random,0.26691101
+Future years,0.05,Difficulty and shared errors,2016,Random,0.3579448
+Future years,0.05,Difficulty and shared errors,2017,Random,0.2155774
+Future years,0.05,Difficulty and shared errors,2018,Random,0.30760711
+Future years,0.05,Difficulty and shared errors,2019,Random,0.57323304
+Future years,0.05,Difficulty and shared errors,2020,Random,0.23518207
+Future years,0.05,Difficulty and shared errors,2021,Random,0.34883788
+Future years,0.05,Difficulty and shared errors,2022,Random,0.29896774
+Future years,0.05,Difficulty and shared errors,2023,Random,0.28052984
+Future years,0.05,Difficulty and shared errors,2024,Random,0.27170823
+Future years,0.05,Difficulty and shared errors,2012,Probability uncertainty,0.21430674
+Future years,0.05,Difficulty and shared errors,2013,Probability uncertainty,0.29074373
+Future years,0.05,Difficulty and shared errors,2014,Probability uncertainty,0.24234393
+Future years,0.05,Difficulty and shared errors,2015,Probability uncertainty,0.16243952
+Future years,0.05,Difficulty and shared errors,2016,Probability uncertainty,0.034938344
+Future years,0.05,Difficulty and shared errors,2017,Probability uncertainty,0.21364637
+Future years,0.05,Difficulty and shared errors,2018,Probability uncertainty,0.21218304
+Future years,0.05,Difficulty and shared errors,2019,Probability uncertainty,0.21061768
+Future years,0.05,Difficulty and shared errors,2020,Probability uncertainty,0.21465428
+Future years,0.05,Difficulty and shared errors,2021,Probability uncertainty,0.43957002
+Future years,0.05,Difficulty and shared errors,2022,Probability uncertainty,0.082111437
+Future years,0.05,Difficulty and shared errors,2023,Probability uncertainty,0.040174672
+Future years,0.05,Difficulty and shared errors,2024,Probability uncertainty,0.19547355
+Future years,0.05,Difficulty and shared errors,2012,Decision-boundary uncertainty,0.060052988
+Future years,0.05,Difficulty and shared errors,2013,Decision-boundary uncertainty,0.059850374
+Future years,0.05,Difficulty and shared errors,2014,Decision-boundary uncertainty,0.060070671
+Future years,0.05,Difficulty and shared errors,2015,Decision-boundary uncertainty,0.082979035
+Future years,0.05,Difficulty and shared errors,2016,Decision-boundary uncertainty,0.13035819
+Future years,0.05,Difficulty and shared errors,2017,Decision-boundary uncertainty,0.059867938
+Future years,0.05,Difficulty and shared errors,2018,Decision-boundary uncertainty,0.059457884
+Future years,0.05,Difficulty and shared errors,2019,Decision-boundary uncertainty,0.059019239
+Future years,0.05,Difficulty and shared errors,2020,Decision-boundary uncertainty,0.048356185
+Future years,0.05,Difficulty and shared errors,2021,Decision-boundary uncertainty,-0.12754213
+Future years,0.05,Difficulty and shared errors,2022,Decision-boundary uncertainty,0.012903226
+Future years,0.05,Difficulty and shared errors,2023,Decision-boundary uncertainty,0.14090247
+Future years,0.05,Difficulty and shared errors,2024,Decision-boundary uncertainty,0.070347412
+Future years,0.05,Difficulty and shared errors,2012,High shortfall probability,0.21430674
+Future years,0.05,Difficulty and shared errors,2013,High shortfall probability,0.26756638
+Future years,0.05,Difficulty and shared errors,2014,High shortfall probability,0.24234393
+Future years,0.05,Difficulty and shared errors,2015,High shortfall probability,0.16243952
+Future years,0.05,Difficulty and shared errors,2016,High shortfall probability,0.034938344
+Future years,0.05,Difficulty and shared errors,2017,High shortfall probability,0.21364637
+Future years,0.05,Difficulty and shared errors,2018,High shortfall probability,0.21218304
+Future years,0.05,Difficulty and shared errors,2019,High shortfall probability,0.21061768
+Future years,0.05,Difficulty and shared errors,2020,High shortfall probability,0.21465428
+Future years,0.05,Difficulty and shared errors,2021,High shortfall probability,0.43957002
+Future years,0.05,Difficulty and shared errors,2022,High shortfall probability,0.082111437
+Future years,0.05,Difficulty and shared errors,2023,High shortfall probability,0.063173217
+Future years,0.05,Difficulty and shared errors,2024,High shortfall probability,0.19547355
+Future years,0.05,Perfect reviewer,2012,Random,-1.3111569
+Future years,0.05,Perfect reviewer,2013,Random,-0.48203022
+Future years,0.05,Perfect reviewer,2014,Random,-0.49734982
+Future years,0.05,Perfect reviewer,2015,Random,-0.55035918
+Future years,0.05,Perfect reviewer,2016,Random,-0.36788021
+Future years,0.05,Perfect reviewer,2017,Random,-0.52061629
+Future years,0.05,Perfect reviewer,2018,Random,-0.4864471
+Future years,0.05,Perfect reviewer,2019,Random,-0.050339939
+Future years,0.05,Perfect reviewer,2020,Random,-0.46675512
+Future years,0.05,Perfect reviewer,2021,Random,-0.097908193
+Future years,0.05,Perfect reviewer,2022,Random,-0.34662757
+Future years,0.05,Perfect reviewer,2023,Random,-0.44949054
+Future years,0.05,Perfect reviewer,2024,Random,-0.46965547
+Future years,0.05,Perfect reviewer,2012,Probability uncertainty,-0.41212835
+Future years,0.05,Perfect reviewer,2013,Probability uncertainty,-0.3080534
+Future years,0.05,Perfect reviewer,2014,Probability uncertainty,-0.33863369
+Future years,0.05,Perfect reviewer,2015,Probability uncertainty,-0.41049699
+Future years,0.05,Perfect reviewer,2016,Probability uncertainty,-0.48443922
+Future years,0.05,Perfect reviewer,2017,Probability uncertainty,-0.4108584
+Future years,0.05,Perfect reviewer,2018,Probability uncertainty,-0.4080443
+Future years,0.05,Perfect reviewer,2019,Probability uncertainty,-0.40503399
+Future years,0.05,Perfect reviewer,2020,Probability uncertainty,-0.4127967
+Future years,0.05,Perfect reviewer,2021,Probability uncertainty,-0.058105752
+Future years,0.05,Perfect reviewer,2022,Probability uncertainty,-0.3372434
+Future years,0.05,Perfect reviewer,2023,Probability uncertainty,-0.50946143
+Future years,0.05,Perfect reviewer,2024,Probability uncertainty,-0.41804815
+Future years,0.05,Perfect reviewer,2012,Decision-boundary uncertainty,0.1913453
+Future years,0.05,Perfect reviewer,2013,Decision-boundary uncertainty,0.19069972
+Future years,0.05,Perfect reviewer,2014,Decision-boundary uncertainty,0.19140165
+Future years,0.05,Perfect reviewer,2015,Decision-boundary uncertainty,0.19058789
+Future years,0.05,Perfect reviewer,2016,Decision-boundary uncertainty,0.27891955
+Future years,0.05,Perfect reviewer,2017,Decision-boundary uncertainty,0.19075569
+Future years,0.05,Perfect reviewer,2018,Decision-boundary uncertainty,0.18944914
+Future years,0.05,Perfect reviewer,2019,Decision-boundary uncertainty,0.1880515
+Future years,0.05,Perfect reviewer,2020,Decision-boundary uncertainty,0.17691287
+Future years,0.05,Perfect reviewer,2021,Decision-boundary uncertainty,-0.13073794
+Future years,0.05,Perfect reviewer,2022,Decision-boundary uncertainty,0.13196481
+Future years,0.05,Perfect reviewer,2023,Decision-boundary uncertainty,0.29112082
+Future years,0.05,Perfect reviewer,2024,Decision-boundary uncertainty,0.20181635
+Future years,0.05,Perfect reviewer,2012,High shortfall probability,-0.41212835
+Future years,0.05,Perfect reviewer,2013,High shortfall probability,-0.32272261
+Future years,0.05,Perfect reviewer,2014,High shortfall probability,-0.33863369
+Future years,0.05,Perfect reviewer,2015,High shortfall probability,-0.41049699
+Future years,0.05,Perfect reviewer,2016,High shortfall probability,-0.48443922
+Future years,0.05,Perfect reviewer,2017,High shortfall probability,-0.4108584
+Future years,0.05,Perfect reviewer,2018,High shortfall probability,-0.4080443
+Future years,0.05,Perfect reviewer,2019,High shortfall probability,-0.40503399
+Future years,0.05,Perfect reviewer,2020,High shortfall probability,-0.4127967
+Future years,0.05,Perfect reviewer,2021,High shortfall probability,-0.058105752
+Future years,0.05,Perfect reviewer,2022,High shortfall probability,-0.3372434
+Future years,0.05,Perfect reviewer,2023,High shortfall probability,-0.49490539
+Future years,0.05,Perfect reviewer,2024,High shortfall probability,-0.41804815
+Future years,0.05,Reference reviewer,2012,Random,-1.1492641
+Future years,0.05,Reference reviewer,2013,Random,-0.43365117
+Future years,0.05,Reference reviewer,2014,Random,-0.46030624
+Future years,0.05,Reference reviewer,2015,Random,-0.50175927
+Future years,0.05,Reference reviewer,2016,Random,-0.34492073
+Future years,0.05,Reference reviewer,2017,Random,-0.49292737
+Future years,0.05,Reference reviewer,2018,Random,-0.46415039
+Future years,0.05,Reference reviewer,2019,Random,-0.10173586
+Future years,0.05,Reference reviewer,2020,Random,-0.43943683
+Future years,0.05,Reference reviewer,2021,Random,-0.18310575
+Future years,0.05,Reference reviewer,2022,Random,-0.35260997
+Future years,0.05,Reference reviewer,2023,Random,-0.42746725
+Future years,0.05,Reference reviewer,2024,Random,-0.43559175
+Future years,0.05,Reference reviewer,2012,Probability uncertainty,-0.63732705
+Future years,0.05,Reference reviewer,2013,Probability uncertainty,-0.4452105
+Future years,0.05,Reference reviewer,2014,Probability uncertainty,-0.50132509
+Future years,0.05,Reference reviewer,2015,Probability uncertainty,-0.58495822
+Future years,0.05,Reference reviewer,2016,Probability uncertainty,-0.72152085
+Future years,0.05,Reference reviewer,2017,Probability uncertainty,-0.63536317
+Future years,0.05,Reference reviewer,2018,Probability uncertainty,-0.63101137
+Future years,0.05,Reference reviewer,2019,Probability uncertainty,-0.62635614
+Future years,0.05,Reference reviewer,2020,Probability uncertainty,-0.63836061
+Future years,0.05,Reference reviewer,2021,Probability uncertainty,-0.21862289
+Future years,0.05,Reference reviewer,2022,Probability uncertainty,-0.58651026
+Future years,0.05,Reference reviewer,2023,Probability uncertainty,-0.73216885
+Future years,0.05,Reference reviewer,2024,Probability uncertainty,-0.63860458
+Future years,0.05,Reference reviewer,2012,Decision-boundary uncertainty,0.14130115
+Future years,0.05,Reference reviewer,2013,Decision-boundary uncertainty,0.14082441
+Future years,0.05,Reference reviewer,2014,Decision-boundary uncertainty,0.14134276
+Future years,0.05,Reference reviewer,2015,Decision-boundary uncertainty,0.15320334
+Future years,0.05,Reference reviewer,2016,Decision-boundary uncertainty,0.22900763
+Future years,0.05,Reference reviewer,2017,Decision-boundary uncertainty,0.14086574
+Future years,0.05,Reference reviewer,2018,Decision-boundary uncertainty,0.1399009
+Future years,0.05,Reference reviewer,2019,Decision-boundary uncertainty,0.1388688
+Future years,0.05,Reference reviewer,2020,Decision-boundary uncertainty,0.12678756
+Future years,0.05,Reference reviewer,2021,Decision-boundary uncertainty,-0.14308542
+Future years,0.05,Reference reviewer,2022,Decision-boundary uncertainty,0.082111437
+Future years,0.05,Reference reviewer,2023,Decision-boundary uncertainty,0.24163028
+Future years,0.05,Reference reviewer,2024,Decision-boundary uncertainty,0.15280381
+Future years,0.05,Reference reviewer,2012,High shortfall probability,-0.63732705
+Future years,0.05,Reference reviewer,2013,High shortfall probability,-0.47234854
+Future years,0.05,Reference reviewer,2014,High shortfall probability,-0.50132509
+Future years,0.05,Reference reviewer,2015,High shortfall probability,-0.58495822
+Future years,0.05,Reference reviewer,2016,High shortfall probability,-0.72152085
+Future years,0.05,Reference reviewer,2017,High shortfall probability,-0.63536317
+Future years,0.05,Reference reviewer,2018,High shortfall probability,-0.63101137
+Future years,0.05,Reference reviewer,2019,High shortfall probability,-0.62635614
+Future years,0.05,Reference reviewer,2020,High shortfall probability,-0.63836061
+Future years,0.05,Reference reviewer,2021,High shortfall probability,-0.21862289
+Future years,0.05,Reference reviewer,2022,High shortfall probability,-0.58651026
+Future years,0.05,Reference reviewer,2023,High shortfall probability,-0.70524017
+Future years,0.05,Reference reviewer,2024,High shortfall probability,-0.63860458
+Future years,0.05,Uninformative reviewer,2012,Random,-0.93023256
+Future years,0.05,Uninformative reviewer,2013,Random,-0.36819715
+Future years,0.05,Uninformative reviewer,2014,Random,-0.41018846
+Future years,0.05,Uninformative reviewer,2015,Random,-0.43600645
+Future years,0.05,Uninformative reviewer,2016,Random,-0.3138579
+Future years,0.05,Uninformative reviewer,2017,Random,-0.45546588
+Future years,0.05,Uninformative reviewer,2018,Random,-0.43398426
+Future years,0.05,Uninformative reviewer,2019,Random,-0.17127152
+Future years,0.05,Uninformative reviewer,2020,Random,-0.40247678
+Future years,0.05,Uninformative reviewer,2021,Random,-0.29837304
+Future years,0.05,Uninformative reviewer,2022,Random,-0.36070381
+Future years,0.05,Uninformative reviewer,2023,Random,-0.39767103
+Future years,0.05,Uninformative reviewer,2024,Random,-0.38950555
+Future years,0.05,Uninformative reviewer,2012,Probability uncertainty,-0.94200765
+Future years,0.05,Uninformative reviewer,2013,Probability uncertainty,-0.630776
+Future years,0.05,Uninformative reviewer,2014,Probability uncertainty,-0.72143698
+Future years,0.05,Uninformative reviewer,2015,Probability uncertainty,-0.82099399
+Future years,0.05,Uninformative reviewer,2016,Probability uncertainty,-1.0422783
+Future years,0.05,Uninformative reviewer,2017,Probability uncertainty,-0.93910492
+Future years,0.05,Uninformative reviewer,2018,Probability uncertainty,-0.93267269
+Future years,0.05,Uninformative reviewer,2019,Probability uncertainty,-0.92579199
+Future years,0.05,Uninformative reviewer,2020,Probability uncertainty,-0.94353531
+Future years,0.05,Uninformative reviewer,2021,Probability uncertainty,-0.43579314
+Future years,0.05,Uninformative reviewer,2022,Probability uncertainty,-0.92375367
+Future years,0.05,Uninformative reviewer,2023,Probability uncertainty,-1.0334789
+Future years,0.05,Uninformative reviewer,2024,Probability uncertainty,-0.93700447
+Future years,0.05,Uninformative reviewer,2012,Decision-boundary uncertainty,0.073594348
+Future years,0.05,Uninformative reviewer,2013,Decision-boundary uncertainty,0.073346047
+Future years,0.05,Uninformative reviewer,2014,Decision-boundary uncertainty,0.073616019
+Future years,0.05,Uninformative reviewer,2015,Decision-boundary uncertainty,0.10262425
+Future years,0.05,Uninformative reviewer,2016,Decision-boundary uncertainty,0.16147974
+Future years,0.05,Uninformative reviewer,2017,Decision-boundary uncertainty,0.073367572
+Future years,0.05,Uninformative reviewer,2018,Decision-boundary uncertainty,0.072865054
+Future years,0.05,Uninformative reviewer,2019,Decision-boundary uncertainty,0.072327499
+Future years,0.05,Uninformative reviewer,2020,Decision-boundary uncertainty,0.058970957
+Future years,0.05,Uninformative reviewer,2021,Decision-boundary uncertainty,-0.15979082
+Future years,0.05,Uninformative reviewer,2022,Decision-boundary uncertainty,0.014662757
+Future years,0.05,Uninformative reviewer,2023,Decision-boundary uncertainty,0.17467249
+Future years,0.05,Uninformative reviewer,2024,Decision-boundary uncertainty,0.08649272
+Future years,0.05,Uninformative reviewer,2012,High shortfall probability,-0.94200765
+Future years,0.05,Uninformative reviewer,2013,High shortfall probability,-0.67478363
+Future years,0.05,Uninformative reviewer,2014,High shortfall probability,-0.72143698
+Future years,0.05,Uninformative reviewer,2015,High shortfall probability,-0.82099399
+Future years,0.05,Uninformative reviewer,2016,High shortfall probability,-1.0422783
+Future years,0.05,Uninformative reviewer,2017,High shortfall probability,-0.93910492
+Future years,0.05,Uninformative reviewer,2018,High shortfall probability,-0.93267269
+Future years,0.05,Uninformative reviewer,2019,High shortfall probability,-0.92579199
+Future years,0.05,Uninformative reviewer,2020,High shortfall probability,-0.94353531
+Future years,0.05,Uninformative reviewer,2021,High shortfall probability,-0.43579314
+Future years,0.05,Uninformative reviewer,2022,High shortfall probability,-0.92375367
+Future years,0.05,Uninformative reviewer,2023,High shortfall probability,-0.98981077
+Future years,0.05,Uninformative reviewer,2024,High shortfall probability,-0.93700447
+Future years,0.05,Weaker reviewer,2012,Random,-1.0254636
+Future years,0.05,Weaker reviewer,2013,Random,-0.39665542
+Future years,0.05,Weaker reviewer,2014,Random,-0.4319788
+Future years,0.05,Weaker reviewer,2015,Random,-0.46459463
+Future years,0.05,Weaker reviewer,2016,Random,-0.32736348
+Future years,0.05,Weaker reviewer,2017,Random,-0.47175348
+Future years,0.05,Weaker reviewer,2018,Random,-0.44709997
+Future years,0.05,Weaker reviewer,2019,Random,-0.14103862
+Future years,0.05,Weaker reviewer,2020,Random,-0.41854637
+Future years,0.05,Weaker reviewer,2021,Random,-0.24825683
+Future years,0.05,Weaker reviewer,2022,Random,-0.35718475
+Future years,0.05,Weaker reviewer,2023,Random,-0.41062591
+Future years,0.05,Weaker reviewer,2024,Random,-0.40954303
+Future years,0.05,Weaker reviewer,2012,Probability uncertainty,-0.80953783
+Future years,0.05,Weaker reviewer,2013,Probability uncertainty,-0.55009535
+Future years,0.05,Weaker reviewer,2014,Probability uncertainty,-0.62573616
+Future years,0.05,Weaker reviewer,2015,Probability uncertainty,-0.71836974
+Future years,0.05,Weaker reviewer,2016,Probability uncertainty,-0.90281856
+Future years,0.05,Weaker reviewer,2017,Probability uncertainty,-0.80704329
+Future years,0.05,Weaker reviewer,2018,Probability uncertainty,-0.80151559
+Future years,0.05,Weaker reviewer,2019,Probability uncertainty,-0.79560249
+Future years,0.05,Weaker reviewer,2020,Probability uncertainty,-0.81085066
+Future years,0.05,Weaker reviewer,2021,Probability uncertainty,-0.3413713
+Future years,0.05,Weaker reviewer,2022,Probability uncertainty,-0.7771261
+Future years,0.05,Weaker reviewer,2023,Probability uncertainty,-0.90247453
+Future years,0.05,Weaker reviewer,2024,Probability uncertainty,-0.80726539
+Future years,0.05,Weaker reviewer,2012,Decision-boundary uncertainty,0.10303209
+Future years,0.05,Weaker reviewer,2013,Decision-boundary uncertainty,0.10268447
+Future years,0.05,Weaker reviewer,2014,Decision-boundary uncertainty,0.10306243
+Future years,0.05,Weaker reviewer,2015,Decision-boundary uncertainty,0.12461516
+Future years,0.05,Weaker reviewer,2016,Decision-boundary uncertainty,0.19083969
+Future years,0.05,Weaker reviewer,2017,Decision-boundary uncertainty,0.1027146
+Future years,0.05,Weaker reviewer,2018,Decision-boundary uncertainty,0.10201108
+Future years,0.05,Weaker reviewer,2019,Decision-boundary uncertainty,0.1012585
+Future years,0.05,Weaker reviewer,2020,Decision-boundary uncertainty,0.088456435
+Future years,0.05,Weaker reviewer,2021,Decision-boundary uncertainty,-0.1525276
+Future years,0.05,Weaker reviewer,2022,Decision-boundary uncertainty,0.04398827
+Future years,0.05,Weaker reviewer,2023,Decision-boundary uncertainty,0.20378457
+Future years,0.05,Weaker reviewer,2024,Decision-boundary uncertainty,0.11532363
+Future years,0.05,Weaker reviewer,2012,High shortfall probability,-0.80953783
+Future years,0.05,Weaker reviewer,2013,High shortfall probability,-0.58676837
+Future years,0.05,Weaker reviewer,2014,High shortfall probability,-0.62573616
+Future years,0.05,Weaker reviewer,2015,High shortfall probability,-0.71836974
+Future years,0.05,Weaker reviewer,2016,High shortfall probability,-0.90281856
+Future years,0.05,Weaker reviewer,2017,High shortfall probability,-0.80704329
+Future years,0.05,Weaker reviewer,2018,High shortfall probability,-0.80151559
+Future years,0.05,Weaker reviewer,2019,High shortfall probability,-0.79560249
+Future years,0.05,Weaker reviewer,2020,High shortfall probability,-0.81085066
+Future years,0.05,Weaker reviewer,2021,High shortfall probability,-0.3413713
+Future years,0.05,Weaker reviewer,2022,High shortfall probability,-0.7771261
+Future years,0.05,Weaker reviewer,2023,High shortfall probability,-0.86608443
+Future years,0.05,Weaker reviewer,2024,High shortfall probability,-0.80726539
+Future years,0.1,Difficulty and shared errors,2012,Random,-0.29750957
+Future years,0.1,Difficulty and shared errors,2013,Random,0.21104298
+Future years,0.1,Difficulty and shared errors,2014,Random,0.15892815
+Future years,0.1,Difficulty and shared errors,2015,Random,0.23059375
+Future years,0.1,Difficulty and shared errors,2016,Random,0.22582501
+Future years,0.1,Difficulty and shared errors,2017,Random,0.22261482
+Future years,0.1,Difficulty and shared errors,2018,Random,0.51066744
+Future years,0.1,Difficulty and shared errors,2019,Random,0.67121076
+Future years,0.1,Difficulty and shared errors,2020,Random,0.10328763
+Future years,0.1,Difficulty and shared errors,2021,Random,0.19391633
+Future years,0.1,Difficulty and shared errors,2022,Random,0.20361877
+Future years,0.1,Difficulty and shared errors,2023,Random,0.2271441
+Future years,0.1,Difficulty and shared errors,2024,Random,0.2776474
+Future years,0.1,Difficulty and shared errors,2012,Probability uncertainty,0.80247277
+Future years,0.1,Difficulty and shared errors,2013,Probability uncertainty,0.82440956
+Future years,0.1,Difficulty and shared errors,2014,Probability uncertainty,0.76266196
+Future years,0.1,Difficulty and shared errors,2015,Probability uncertainty,0.73303035
+Future years,0.1,Difficulty and shared errors,2016,Probability uncertainty,0.3112155
+Future years,0.1,Difficulty and shared errors,2017,Probability uncertainty,0.8
+Future years,0.1,Difficulty and shared errors,2018,Probability uncertainty,0.79452055
+Future years,0.1,Difficulty and shared errors,2019,Probability uncertainty,0.78865905
+Future years,0.1,Difficulty and shared errors,2020,Probability uncertainty,0.80377414
+Future years,0.1,Difficulty and shared errors,2021,Probability uncertainty,1.1833236
+Future years,0.1,Difficulty and shared errors,2022,Probability uncertainty,0.48651026
+Future years,0.1,Difficulty and shared errors,2023,Probability uncertainty,0.48442504
+Future years,0.1,Difficulty and shared errors,2024,Probability uncertainty,0.78593052
+Future years,0.1,Difficulty and shared errors,2012,Decision-boundary uncertainty,0.078893141
+Future years,0.1,Difficulty and shared errors,2013,Decision-boundary uncertainty,0.078626962
+Future years,0.1,Difficulty and shared errors,2014,Decision-boundary uncertainty,0.078916372
+Future years,0.1,Difficulty and shared errors,2015,Decision-boundary uncertainty,0.16068025
+Future years,0.1,Difficulty and shared errors,2016,Decision-boundary uncertainty,0.055490311
+Future years,0.1,Difficulty and shared errors,2017,Decision-boundary uncertainty,0.078650037
+Future years,0.1,Difficulty and shared errors,2018,Decision-boundary uncertainty,0.078111338
+Future years,0.1,Difficulty and shared errors,2019,Decision-boundary uncertainty,0.077535079
+Future years,0.1,Difficulty and shared errors,2020,Decision-boundary uncertainty,0.090815273
+Future years,0.1,Difficulty and shared errors,2021,Decision-boundary uncertainty,-0.072051133
+Future years,0.1,Difficulty and shared errors,2022,Decision-boundary uncertainty,-0.015835777
+Future years,0.1,Difficulty and shared errors,2023,Decision-boundary uncertainty,0.15924309
+Future years,0.1,Difficulty and shared errors,2024,Decision-boundary uncertainty,0.091682283
+Future years,0.1,Difficulty and shared errors,2012,High shortfall probability,0.70944951
+Future years,0.1,Difficulty and shared errors,2013,High shortfall probability,0.82440956
+Future years,0.1,Difficulty and shared errors,2014,High shortfall probability,0.66961131
+Future years,0.1,Difficulty and shared errors,2015,High shortfall probability,0.64037531
+Future years,0.1,Difficulty and shared errors,2016,High shortfall probability,0.21843805
+Future years,0.1,Difficulty and shared errors,2017,High shortfall probability,0.70726339
+Future years,0.1,Difficulty and shared errors,2018,High shortfall probability,0.70241912
+Future years,0.1,Difficulty and shared errors,2019,High shortfall probability,0.69723709
+Future years,0.1,Difficulty and shared errors,2020,High shortfall probability,0.71060003
+Future years,0.1,Difficulty and shared errors,2021,High shortfall probability,1.0915166
+Future years,0.1,Difficulty and shared errors,2022,High shortfall probability,0.39384164
+Future years,0.1,Difficulty and shared errors,2023,High shortfall probability,0.39243086
+Future years,0.1,Difficulty and shared errors,2024,High shortfall probability,0.69482485
+Future years,0.1,Perfect reviewer,2012,Random,-3.1339417
+Future years,0.1,Perfect reviewer,2013,Random,-2.1067918
+Future years,0.1,Perfect reviewer,2014,Random,-2.1319199
+Future years,0.1,Perfect reviewer,2015,Random,-2.1143527
+Future years,0.1,Perfect reviewer,2016,Random,-1.9559601
+Future years,0.1,Perfect reviewer,2017,Random,-1.877036
+Future years,0.1,Perfect reviewer,2018,Random,-1.7228213
+Future years,0.1,Perfect reviewer,2019,Random,-1.4396065
+Future years,0.1,Perfect reviewer,2020,Random,-2.0869822
+Future years,0.1,Perfect reviewer,2021,Random,-1.3730389
+Future years,0.1,Perfect reviewer,2022,Random,-1.8926686
+Future years,0.1,Perfect reviewer,2023,Random,-2.0422125
+Future years,0.1,Perfect reviewer,2024,Random,-1.849791
+Future years,0.1,Perfect reviewer,2012,Probability uncertainty,-0.51516044
+Future years,0.1,Perfect reviewer,2013,Probability uncertainty,-0.42540707
+Future years,0.1,Perfect reviewer,2014,Probability uncertainty,-0.42697291
+Future years,0.1,Perfect reviewer,2015,Probability uncertainty,-0.41049699
+Future years,0.1,Perfect reviewer,2016,Probability uncertainty,-0.7486788
+Future years,0.1,Perfect reviewer,2017,Probability uncertainty,-0.513573
+Future years,0.1,Perfect reviewer,2018,Probability uncertainty,-0.51005538
+Future years,0.1,Perfect reviewer,2019,Probability uncertainty,-0.50629249
+Future years,0.1,Perfect reviewer,2020,Probability uncertainty,-0.51599587
+Future years,0.1,Perfect reviewer,2021,Probability uncertainty,0.10168507
+Future years,0.1,Perfect reviewer,2022,Probability uncertainty,-0.45454545
+Future years,0.1,Perfect reviewer,2023,Probability uncertainty,-0.713246
+Future years,0.1,Perfect reviewer,2024,Probability uncertainty,-0.50454087
+Future years,0.1,Perfect reviewer,2012,Decision-boundary uncertainty,0.044156609
+Future years,0.1,Perfect reviewer,2013,Decision-boundary uncertainty,0.044007628
+Future years,0.1,Perfect reviewer,2014,Decision-boundary uncertainty,0.044169611
+Future years,0.1,Perfect reviewer,2015,Decision-boundary uncertainty,0.14660607
+Future years,0.1,Perfect reviewer,2016,Decision-boundary uncertainty,0.04403993
+Future years,0.1,Perfect reviewer,2017,Decision-boundary uncertainty,0.044020543
+Future years,0.1,Perfect reviewer,2018,Decision-boundary uncertainty,0.043719032
+Future years,0.1,Perfect reviewer,2019,Decision-boundary uncertainty,0.043396499
+Future years,0.1,Perfect reviewer,2020,Decision-boundary uncertainty,0.058970957
+Future years,0.1,Perfect reviewer,2021,Decision-boundary uncertainty,-0.029052876
+Future years,0.1,Perfect reviewer,2022,Decision-boundary uncertainty,-0.13196481
+Future years,0.1,Perfect reviewer,2023,Decision-boundary uncertainty,0.11644833
+Future years,0.1,Perfect reviewer,2024,Decision-boundary uncertainty,0.057661813
+Future years,0.1,Perfect reviewer,2012,High shortfall probability,-0.57403591
+Future years,0.1,Perfect reviewer,2013,High shortfall probability,-0.42540707
+Future years,0.1,Perfect reviewer,2014,High shortfall probability,-0.48586572
+Future years,0.1,Perfect reviewer,2015,High shortfall probability,-0.46913942
+Future years,0.1,Perfect reviewer,2016,High shortfall probability,-0.80739871
+Future years,0.1,Perfect reviewer,2017,High shortfall probability,-0.57226706
+Future years,0.1,Perfect reviewer,2018,High shortfall probability,-0.56834742
+Future years,0.1,Perfect reviewer,2019,High shortfall probability,-0.56415449
+Future years,0.1,Perfect reviewer,2020,High shortfall probability,-0.57496683
+Future years,0.1,Perfect reviewer,2021,High shortfall probability,0.043579314
+Future years,0.1,Perfect reviewer,2022,High shortfall probability,-0.51319648
+Future years,0.1,Perfect reviewer,2023,High shortfall probability,-0.77147016
+Future years,0.1,Perfect reviewer,2024,High shortfall probability,-0.56220268
+Future years,0.1,Reference reviewer,2012,Random,-2.5704445
+Future years,0.1,Reference reviewer,2013,Random,-1.6746223
+Future years,0.1,Reference reviewer,2014,Random,-1.712927
+Future years,0.1,Reference reviewer,2015,Random,-1.6961443
+Future years,0.1,Reference reviewer,2016,Random,-1.6010863
+Future years,0.1,Reference reviewer,2017,Random,-1.5273074
+Future years,0.1,Reference reviewer,2018,Random,-1.3995191
+Future years,0.1,Reference reviewer,2019,Random,-1.1646752
+Future years,0.1,Reference reviewer,2020,Random,-1.6922453
+Future years,0.1,Reference reviewer,2021,Random,-1.2626525
+Future years,0.1,Reference reviewer,2022,Random,-1.5529179
+Future years,0.1,Reference reviewer,2023,Random,-1.6418341
+Future years,0.1,Reference reviewer,2024,Random,-1.4897939
+Future years,0.1,Reference reviewer,2012,Probability uncertainty,-0.71533706
+Future years,0.1,Reference reviewer,2013,Probability uncertainty,-0.55009535
+Future years,0.1,Reference reviewer,2014,Probability uncertainty,-0.55212014
+Future years,0.1,Reference reviewer,2015,Probability uncertainty,-0.53511215
+Future years,0.1,Reference reviewer,2016,Probability uncertainty,-0.9982384
+Future years,0.1,Reference reviewer,2017,Probability uncertainty,-0.7131328
+Future years,0.1,Reference reviewer,2018,Probability uncertainty,-0.70824832
+Future years,0.1,Reference reviewer,2019,Probability uncertainty,-0.70302329
+Future years,0.1,Reference reviewer,2020,Probability uncertainty,-0.71649713
+Future years,0.1,Reference reviewer,2021,Probability uncertainty,-0.058832074
+Future years,0.1,Reference reviewer,2022,Probability uncertainty,-0.69134897
+Future years,0.1,Reference reviewer,2023,Probability uncertainty,-0.88646288
+Future years,0.1,Reference reviewer,2024,Probability uncertainty,-0.70059103
+Future years,0.1,Reference reviewer,2012,Decision-boundary uncertainty,0.069178687
+Future years,0.1,Reference reviewer,2013,Decision-boundary uncertainty,0.068945284
+Future years,0.1,Reference reviewer,2014,Decision-boundary uncertainty,0.069199058
+Future years,0.1,Reference reviewer,2015,Decision-boundary uncertainty,0.1715291
+Future years,0.1,Reference reviewer,2016,Decision-boundary uncertainty,0.05651791
+Future years,0.1,Reference reviewer,2017,Decision-boundary uncertainty,0.068965517
+Future years,0.1,Reference reviewer,2018,Decision-boundary uncertainty,0.068493151
+Future years,0.1,Reference reviewer,2019,Decision-boundary uncertainty,0.067987849
+Future years,0.1,Reference reviewer,2020,Decision-boundary uncertainty,0.084033613
+Future years,0.1,Reference reviewer,2021,Decision-boundary uncertainty,-0.053747821
+Future years,0.1,Reference reviewer,2022,Decision-boundary uncertainty,-0.082111437
+Future years,0.1,Reference reviewer,2023,Decision-boundary uncertainty,0.15356623
+Future years,0.1,Reference reviewer,2024,Decision-boundary uncertainty,0.082168084
+Future years,0.1,Reference reviewer,2012,High shortfall probability,-0.8242567
+Future years,0.1,Reference reviewer,2013,High shortfall probability,-0.55009535
+Future years,0.1,Reference reviewer,2014,High shortfall probability,-0.66107185
+Future years,0.1,Reference reviewer,2015,High shortfall probability,-0.64360065
+Future years,0.1,Reference reviewer,2016,High shortfall probability,-1.1068702
+Future years,0.1,Reference reviewer,2017,High shortfall probability,-0.8217168
+Future years,0.1,Reference reviewer,2018,High shortfall probability,-0.8160886
+Future years,0.1,Reference reviewer,2019,High shortfall probability,-0.81006799
+Future years,0.1,Reference reviewer,2020,High shortfall probability,-0.8255934
+Future years,0.1,Reference reviewer,2021,High shortfall probability,-0.16632772
+Future years,0.1,Reference reviewer,2022,High shortfall probability,-0.79985337
+Future years,0.1,Reference reviewer,2023,High shortfall probability,-0.99417758
+Future years,0.1,Reference reviewer,2024,High shortfall probability,-0.80726539
+Future years,0.1,Uninformative reviewer,2012,Random,-1.8080659
+Future years,0.1,Uninformative reviewer,2013,Random,-1.0899223
+Future years,0.1,Uninformative reviewer,2014,Random,-1.1460542
+Future years,0.1,Uninformative reviewer,2015,Random,-1.1303328
+Future years,0.1,Uninformative reviewer,2016,Random,-1.120963
+Future years,0.1,Uninformative reviewer,2017,Random,-1.0541453
+Future years,0.1,Uninformative reviewer,2018,Random,-0.96211017
+Future years,0.1,Uninformative reviewer,2019,Random,-0.79270939
+Future years,0.1,Uninformative reviewer,2020,Random,-1.1581896
+Future years,0.1,Uninformative reviewer,2021,Random,-1.1133062
+Future years,0.1,Uninformative reviewer,2022,Random,-1.0932551
+Future years,0.1,Uninformative reviewer,2023,Random,-1.1001456
+Future years,0.1,Uninformative reviewer,2024,Random,-1.0027389
+Future years,0.1,Uninformative reviewer,2012,Probability uncertainty,-0.98616426
+Future years,0.1,Uninformative reviewer,2013,Probability uncertainty,-0.71879126
+Future years,0.1,Uninformative reviewer,2014,Probability uncertainty,-0.72143698
+Future years,0.1,Uninformative reviewer,2015,Probability uncertainty,-0.70370913
+Future years,0.1,Uninformative reviewer,2016,Probability uncertainty,-1.3358779
+Future years,0.1,Uninformative reviewer,2017,Probability uncertainty,-0.98312546
+Future years,0.1,Uninformative reviewer,2018,Probability uncertainty,-0.97639172
+Future years,0.1,Uninformative reviewer,2019,Probability uncertainty,-0.96918849
+Future years,0.1,Uninformative reviewer,2020,Probability uncertainty,-0.98776353
+Future years,0.1,Uninformative reviewer,2021,Probability uncertainty,-0.27600232
+Future years,0.1,Uninformative reviewer,2022,Probability uncertainty,-1.0117302
+Future years,0.1,Uninformative reviewer,2023,Probability uncertainty,-1.1208151
+Future years,0.1,Uninformative reviewer,2024,Probability uncertainty,-0.96583538
+Future years,0.1,Uninformative reviewer,2012,Decision-boundary uncertainty,0.10303209
+Future years,0.1,Uninformative reviewer,2013,Decision-boundary uncertainty,0.10268447
+Future years,0.1,Uninformative reviewer,2014,Decision-boundary uncertainty,0.10306243
+Future years,0.1,Uninformative reviewer,2015,Decision-boundary uncertainty,0.2052485
+Future years,0.1,Uninformative reviewer,2016,Decision-boundary uncertainty,0.073399883
+Future years,0.1,Uninformative reviewer,2017,Decision-boundary uncertainty,0.1027146
+Future years,0.1,Uninformative reviewer,2018,Decision-boundary uncertainty,0.10201108
+Future years,0.1,Uninformative reviewer,2019,Decision-boundary uncertainty,0.1012585
+Future years,0.1,Uninformative reviewer,2020,Decision-boundary uncertainty,0.11794191
+Future years,0.1,Uninformative reviewer,2021,Decision-boundary uncertainty,-0.087158629
+Future years,0.1,Uninformative reviewer,2022,Decision-boundary uncertainty,-0.014662757
+Future years,0.1,Uninformative reviewer,2023,Decision-boundary uncertainty,0.20378457
+Future years,0.1,Uninformative reviewer,2024,Decision-boundary uncertainty,0.11532363
+Future years,0.1,Uninformative reviewer,2012,High shortfall probability,-1.1627907
+Future years,0.1,Uninformative reviewer,2013,High shortfall probability,-0.71879126
+Future years,0.1,Uninformative reviewer,2014,High shortfall probability,-0.89811543
+Future years,0.1,Uninformative reviewer,2015,High shortfall probability,-0.87963642
+Future years,0.1,Uninformative reviewer,2016,High shortfall probability,-1.5120376
+Future years,0.1,Uninformative reviewer,2017,High shortfall probability,-1.1592076
+Future years,0.1,Uninformative reviewer,2018,High shortfall probability,-1.1512679
+Future years,0.1,Uninformative reviewer,2019,High shortfall probability,-1.1427745
+Future years,0.1,Uninformative reviewer,2020,High shortfall probability,-1.1646764
+Future years,0.1,Uninformative reviewer,2021,High shortfall probability,-0.45031958
+Future years,0.1,Uninformative reviewer,2022,High shortfall probability,-1.1876833
+Future years,0.1,Uninformative reviewer,2023,High shortfall probability,-1.2954876
+Future years,0.1,Uninformative reviewer,2024,High shortfall probability,-1.1388208
+Future years,0.1,Weaker reviewer,2012,Random,-2.1395349
+Future years,0.1,Weaker reviewer,2013,Random,-1.3441397
+Future years,0.1,Weaker reviewer,2014,Random,-1.3925206
+Future years,0.1,Weaker reviewer,2015,Random,-1.3763378
+Future years,0.1,Weaker reviewer,2016,Random,-1.3297123
+Future years,0.1,Weaker reviewer,2017,Random,-1.2598679
+Future years,0.1,Weaker reviewer,2018,Random,-1.152288
+Future years,0.1,Weaker reviewer,2019,Random,-0.95443368
+Future years,0.1,Weaker reviewer,2020,Random,-1.3903877
+Future years,0.1,Weaker reviewer,2021,Random,-1.1782394
+Future years,0.1,Weaker reviewer,2022,Random,-1.2931085
+Future years,0.1,Weaker reviewer,2023,Random,-1.3356623
+Future years,0.1,Weaker reviewer,2024,Random,-1.2145019
+Future years,0.1,Weaker reviewer,2012,Probability uncertainty,-0.86841331
+Future years,0.1,Weaker reviewer,2013,Probability uncertainty,-0.64544521
+Future years,0.1,Weaker reviewer,2014,Probability uncertainty,-0.64782097
+Future years,0.1,Weaker reviewer,2015,Probability uncertainty,-0.6304061
+Future years,0.1,Weaker reviewer,2016,Probability uncertainty,-1.1890781
+Future years,0.1,Weaker reviewer,2017,Probability uncertainty,-0.86573734
+Future years,0.1,Weaker reviewer,2018,Probability uncertainty,-0.85980764
+Future years,0.1,Weaker reviewer,2019,Probability uncertainty,-0.85346449
+Future years,0.1,Weaker reviewer,2020,Probability uncertainty,-0.86982161
+Future years,0.1,Weaker reviewer,2021,Probability uncertainty,-0.18158048
+Future years,0.1,Weaker reviewer,2022,Probability uncertainty,-0.87243402
+Future years,0.1,Weaker reviewer,2023,Probability uncertainty,-1.0189229
+Future years,0.1,Weaker reviewer,2024,Probability uncertainty,-0.85051175
+Future years,0.1,Weaker reviewer,2012,Decision-boundary uncertainty,0.088313218
+Future years,0.1,Weaker reviewer,2013,Decision-boundary uncertainty,0.088015256
+Future years,0.1,Weaker reviewer,2014,Decision-boundary uncertainty,0.088339223
+Future years,0.1,Weaker reviewer,2015,Decision-boundary uncertainty,0.19058789
+Future years,0.1,Weaker reviewer,2016,Decision-boundary uncertainty,0.066059894
+Future years,0.1,Weaker reviewer,2017,Decision-boundary uncertainty,0.088041086
+Future years,0.1,Weaker reviewer,2018,Decision-boundary uncertainty,0.087438065
+Future years,0.1,Weaker reviewer,2019,Decision-boundary uncertainty,0.086792999
+Future years,0.1,Weaker reviewer,2020,Decision-boundary uncertainty,0.10319917
+Future years,0.1,Weaker reviewer,2021,Decision-boundary uncertainty,-0.072632191
+Future years,0.1,Weaker reviewer,2022,Decision-boundary uncertainty,-0.04398827
+Future years,0.1,Weaker reviewer,2023,Decision-boundary uncertainty,0.18195051
+Future years,0.1,Weaker reviewer,2024,Decision-boundary uncertainty,0.10090817
+Future years,0.1,Weaker reviewer,2012,High shortfall probability,-1.015602
+Future years,0.1,Weaker reviewer,2013,High shortfall probability,-0.64544521
+Future years,0.1,Weaker reviewer,2014,High shortfall probability,-0.795053
+Future years,0.1,Weaker reviewer,2015,High shortfall probability,-0.77701217
+Future years,0.1,Weaker reviewer,2016,High shortfall probability,-1.3358779
+Future years,0.1,Weaker reviewer,2017,High shortfall probability,-1.0124725
+Future years,0.1,Weaker reviewer,2018,High shortfall probability,-1.0055377
+Future years,0.1,Weaker reviewer,2019,High shortfall probability,-0.99811949
+Future years,0.1,Weaker reviewer,2020,High shortfall probability,-1.017249
+Future years,0.1,Weaker reviewer,2021,High shortfall probability,-0.32684486
+Future years,0.1,Weaker reviewer,2022,High shortfall probability,-1.0190616
+Future years,0.1,Weaker reviewer,2023,High shortfall probability,-1.1644833
+Future years,0.1,Weaker reviewer,2024,High shortfall probability,-0.99466628
+Future years,0.2,Difficulty and shared errors,2012,Random,-0.07510156
+Future years,0.2,Difficulty and shared errors,2013,Random,0.87527065
+Future years,0.2,Difficulty and shared errors,2014,Random,0.61843345
+Future years,0.2,Difficulty and shared errors,2015,Random,0.74034892
+Future years,0.2,Difficulty and shared errors,2016,Random,0.83321198
+Future years,0.2,Difficulty and shared errors,2017,Random,0.69270139
+Future years,0.2,Difficulty and shared errors,2018,Random,1.0744331
+Future years,0.2,Difficulty and shared errors,2019,Random,1.2086272
+Future years,0.2,Difficulty and shared errors,2020,Random,0.77927761
+Future years,0.2,Difficulty and shared errors,2021,Random,0.41199303
+Future years,0.2,Difficulty and shared errors,2022,Random,0.70854545
+Future years,0.2,Difficulty and shared errors,2023,Random,0.87372926
+Future years,0.2,Difficulty and shared errors,2024,Random,0.83754361
+Future years,0.2,Difficulty and shared errors,2012,Probability uncertainty,1.7135708
+Future years,0.2,Difficulty and shared errors,2013,Probability uncertainty,2.0800939
+Future years,0.2,Difficulty and shared errors,2014,Probability uncertainty,1.5379859
+Future years,0.2,Difficulty and shared errors,2015,Probability uncertainty,1.4543322
+Future years,0.2,Difficulty and shared errors,2016,Probability uncertainty,0.95742807
+Future years,0.2,Difficulty and shared errors,2017,Probability uncertainty,1.7082905
+Future years,0.2,Difficulty and shared errors,2018,Probability uncertainty,1.6965899
+Future years,0.2,Difficulty and shared errors,2019,Probability uncertainty,1.6840735
+Future years,0.2,Difficulty and shared errors,2020,Probability uncertainty,1.7163497
+Future years,0.2,Difficulty and shared errors,2021,Probability uncertainty,1.6560139
+Future years,0.2,Difficulty and shared errors,2022,Probability uncertainty,1.3821114
+Future years,0.2,Difficulty and shared errors,2023,Probability uncertainty,1.1583697
+Future years,0.2,Difficulty and shared errors,2024,Probability uncertainty,1.6782471
+Future years,0.2,Difficulty and shared errors,2012,Decision-boundary uncertainty,0.00088313218
+Future years,0.2,Difficulty and shared errors,2013,Decision-boundary uncertainty,0.00088015256
+Future years,0.2,Difficulty and shared errors,2014,Decision-boundary uncertainty,0.00088339223
+Future years,0.2,Difficulty and shared errors,2015,Decision-boundary uncertainty,0.035185457
+Future years,0.2,Difficulty and shared errors,2016,Decision-boundary uncertainty,0.083969466
+Future years,0.2,Difficulty and shared errors,2017,Decision-boundary uncertainty,0.00088041086
+Future years,0.2,Difficulty and shared errors,2018,Decision-boundary uncertainty,0.00087438065
+Future years,0.2,Difficulty and shared errors,2019,Decision-boundary uncertainty,0.00086792999
+Future years,0.2,Difficulty and shared errors,2020,Decision-boundary uncertainty,0.00088456435
+Future years,0.2,Difficulty and shared errors,2021,Decision-boundary uncertainty,-0.17867519
+Future years,0.2,Difficulty and shared errors,2022,Decision-boundary uncertainty,-0.11495601
+Future years,0.2,Difficulty and shared errors,2023,Decision-boundary uncertainty,0.16390102
+Future years,0.2,Difficulty and shared errors,2024,Decision-boundary uncertainty,0.015280381
+Future years,0.2,Difficulty and shared errors,2012,High shortfall probability,1.6932588
+Future years,0.2,Difficulty and shared errors,2013,High shortfall probability,2.0830277
+Future years,0.2,Difficulty and shared errors,2014,High shortfall probability,1.5176678
+Future years,0.2,Difficulty and shared errors,2015,High shortfall probability,1.4341006
+Future years,0.2,Difficulty and shared errors,2016,High shortfall probability,0.9371697
+Future years,0.2,Difficulty and shared errors,2017,High shortfall probability,1.6880411
+Future years,0.2,Difficulty and shared errors,2018,High shortfall probability,1.6764792
+Future years,0.2,Difficulty and shared errors,2019,High shortfall probability,1.6641111
+Future years,0.2,Difficulty and shared errors,2020,High shortfall probability,1.6960047
+Future years,0.2,Difficulty and shared errors,2021,High shortfall probability,1.6359675
+Future years,0.2,Difficulty and shared errors,2022,High shortfall probability,1.3589443
+Future years,0.2,Difficulty and shared errors,2023,High shortfall probability,1.1382824
+Future years,0.2,Difficulty and shared errors,2024,High shortfall probability,1.6583538
+Future years,0.2,Perfect reviewer,2012,Random,-4.9163968
+Future years,0.2,Perfect reviewer,2013,Random,-3.3008655
+Future years,0.2,Perfect reviewer,2014,Random,-3.3695524
+Future years,0.2,Perfect reviewer,2015,Random,-3.4519865
+Future years,0.2,Perfect reviewer,2016,Random,-2.8514386
+Future years,0.2,Perfect reviewer,2017,Random,-3.0157007
+Future years,0.2,Perfect reviewer,2018,Random,-2.9513261
+Future years,0.2,Perfect reviewer,2019,Random,-2.6952119
+Future years,0.2,Perfect reviewer,2020,Random,-3.1169099
+Future years,0.2,Perfect reviewer,2021,Random,-2.4488669
+Future years,0.2,Perfect reviewer,2022,Random,-2.8096774
+Future years,0.2,Perfect reviewer,2023,Random,-3.0299854
+Future years,0.2,Perfect reviewer,2024,Random,-2.7922733
+Future years,0.2,Perfect reviewer,2012,Probability uncertainty,-0.044156609
+Future years,0.2,Perfect reviewer,2013,Probability uncertainty,0.26404577
+Future years,0.2,Perfect reviewer,2014,Probability uncertainty,0.073616019
+Future years,0.2,Perfect reviewer,2015,Probability uncertainty,-0.014660607
+Future years,0.2,Perfect reviewer,2016,Probability uncertainty,-0.38167939
+Future years,0.2,Perfect reviewer,2017,Probability uncertainty,-0.044020543
+Future years,0.2,Perfect reviewer,2018,Probability uncertainty,-0.043719032
+Future years,0.2,Perfect reviewer,2019,Probability uncertainty,-0.043396499
+Future years,0.2,Perfect reviewer,2020,Probability uncertainty,-0.044228218
+Future years,0.2,Perfect reviewer,2021,Probability uncertainty,-0.058105752
+Future years,0.2,Perfect reviewer,2022,Probability uncertainty,0.16129032
+Future years,0.2,Perfect reviewer,2023,Probability uncertainty,-0.30567686
+Future years,0.2,Perfect reviewer,2024,Probability uncertainty,-0.04324636
+Future years,0.2,Perfect reviewer,2012,Decision-boundary uncertainty,-0.338534
+Future years,0.2,Perfect reviewer,2013,Decision-boundary uncertainty,-0.33739181
+Future years,0.2,Perfect reviewer,2014,Decision-boundary uncertainty,-0.33863369
+Future years,0.2,Perfect reviewer,2015,Decision-boundary uncertainty,-0.38117578
+Future years,0.2,Perfect reviewer,2016,Decision-boundary uncertainty,-0.14679977
+Future years,0.2,Perfect reviewer,2017,Decision-boundary uncertainty,-0.33749083
+Future years,0.2,Perfect reviewer,2018,Decision-boundary uncertainty,-0.33517925
+Future years,0.2,Perfect reviewer,2019,Decision-boundary uncertainty,-0.3327065
+Future years,0.2,Perfect reviewer,2020,Decision-boundary uncertainty,-0.339083
+Future years,0.2,Perfect reviewer,2021,Decision-boundary uncertainty,-0.36316095
+Future years,0.2,Perfect reviewer,2022,Decision-boundary uncertainty,-0.3372434
+Future years,0.2,Perfect reviewer,2023,Decision-boundary uncertainty,-0.13100437
+Future years,0.2,Perfect reviewer,2024,Decision-boundary uncertainty,-0.31713997
+Future years,0.2,Perfect reviewer,2012,High shortfall probability,-0.058875478
+Future years,0.2,Perfect reviewer,2013,High shortfall probability,0.26404577
+Future years,0.2,Perfect reviewer,2014,High shortfall probability,0.058892815
+Future years,0.2,Perfect reviewer,2015,High shortfall probability,-0.029321214
+Future years,0.2,Perfect reviewer,2016,High shortfall probability,-0.39635937
+Future years,0.2,Perfect reviewer,2017,High shortfall probability,-0.058694057
+Future years,0.2,Perfect reviewer,2018,High shortfall probability,-0.058292043
+Future years,0.2,Perfect reviewer,2019,High shortfall probability,-0.057861999
+Future years,0.2,Perfect reviewer,2020,High shortfall probability,-0.058970957
+Future years,0.2,Perfect reviewer,2021,High shortfall probability,-0.072632191
+Future years,0.2,Perfect reviewer,2022,High shortfall probability,0.14662757
+Future years,0.2,Perfect reviewer,2023,High shortfall probability,-0.3202329
+Future years,0.2,Perfect reviewer,2024,High shortfall probability,-0.057661813
+Future years,0.2,Reference reviewer,2012,Random,-3.9490433
+Future years,0.2,Reference reviewer,2013,Random,-2.5023617
+Future years,0.2,Reference reviewer,2014,Random,-2.6161661
+Future years,0.2,Reference reviewer,2015,Random,-2.6614279
+Future years,0.2,Reference reviewer,2016,Random,-2.2564885
+Future years,0.2,Reference reviewer,2017,Random,-2.3718709
+Future years,0.2,Reference reviewer,2018,Random,-2.3193384
+Future years,0.2,Reference reviewer,2019,Random,-2.1077246
+Future years,0.2,Reference reviewer,2020,Random,-2.4467345
+Future years,0.2,Reference reviewer,2021,Random,-2.2720511
+Future years,0.2,Reference reviewer,2022,Random,-2.2530645
+Future years,0.2,Reference reviewer,2023,Random,-2.3205386
+Future years,0.2,Reference reviewer,2024,Random,-2.1749604
+Future years,0.2,Reference reviewer,2012,Probability uncertainty,-0.43199882
+Future years,0.2,Reference reviewer,2013,Probability uncertainty,0.13935749
+Future years,0.2,Reference reviewer,2014,Probability uncertainty,-0.21422261
+Future years,0.2,Reference reviewer,2015,Probability uncertainty,-0.26389093
+Future years,0.2,Reference reviewer,2016,Probability uncertainty,-0.89327657
+Future years,0.2,Reference reviewer,2017,Probability uncertainty,-0.43066764
+Future years,0.2,Reference reviewer,2018,Probability uncertainty,-0.42771787
+Future years,0.2,Reference reviewer,2019,Probability uncertainty,-0.42456242
+Future years,0.2,Reference reviewer,2020,Probability uncertainty,-0.4326994
+Future years,0.2,Reference reviewer,2021,Probability uncertainty,-0.42852992
+Future years,0.2,Reference reviewer,2022,Probability uncertainty,-0.25
+Future years,0.2,Reference reviewer,2023,Probability uncertainty,-0.66448326
+Future years,0.2,Reference reviewer,2024,Probability uncertainty,-0.42309356
+Future years,0.2,Reference reviewer,2012,Decision-boundary uncertainty,-0.12584634
+Future years,0.2,Reference reviewer,2013,Decision-boundary uncertainty,-0.12542174
+Future years,0.2,Reference reviewer,2014,Decision-boundary uncertainty,-0.12588339
+Future years,0.2,Reference reviewer,2015,Decision-boundary uncertainty,-0.13194546
+Future years,0.2,Reference reviewer,2016,Decision-boundary uncertainty,0.027891955
+Future years,0.2,Reference reviewer,2017,Decision-boundary uncertainty,-0.12545855
+Future years,0.2,Reference reviewer,2018,Decision-boundary uncertainty,-0.12459924
+Future years,0.2,Reference reviewer,2019,Decision-boundary uncertainty,-0.12368002
+Future years,0.2,Reference reviewer,2020,Decision-boundary uncertainty,-0.12605042
+Future years,0.2,Reference reviewer,2021,Decision-boundary uncertainty,-0.30142359
+Future years,0.2,Reference reviewer,2022,Decision-boundary uncertainty,-0.18768328
+Future years,0.2,Reference reviewer,2023,Decision-boundary uncertainty,0.079330422
+Future years,0.2,Reference reviewer,2024,Decision-boundary uncertainty,-0.10883667
+Future years,0.2,Reference reviewer,2012,High shortfall probability,-0.45922873
+Future years,0.2,Reference reviewer,2013,High shortfall probability,0.13935749
+Future years,0.2,Reference reviewer,2014,High shortfall probability,-0.24146054
+Future years,0.2,Reference reviewer,2015,High shortfall probability,-0.29101305
+Future years,0.2,Reference reviewer,2016,High shortfall probability,-0.92043453
+Future years,0.2,Reference reviewer,2017,High shortfall probability,-0.45781365
+Future years,0.2,Reference reviewer,2018,High shortfall probability,-0.45467794
+Future years,0.2,Reference reviewer,2019,High shortfall probability,-0.45132359
+Future years,0.2,Reference reviewer,2020,High shortfall probability,-0.45997346
+Future years,0.2,Reference reviewer,2021,High shortfall probability,-0.45540383
+Future years,0.2,Reference reviewer,2022,High shortfall probability,-0.2771261
+Future years,0.2,Reference reviewer,2023,High shortfall probability,-0.69141194
+Future years,0.2,Reference reviewer,2024,High shortfall probability,-0.44976215
+Future years,0.2,Uninformative reviewer,2012,Random,-2.6402708
+Future years,0.2,Uninformative reviewer,2013,Random,-1.4220332
+Future years,0.2,Uninformative reviewer,2014,Random,-1.5968787
+Future years,0.2,Uninformative reviewer,2015,Random,-1.5918487
+Future years,0.2,Uninformative reviewer,2016,Random,-1.4515561
+Future years,0.2,Uninformative reviewer,2017,Random,-1.500807
+Future years,0.2,Uninformative reviewer,2018,Random,-1.4642961
+Future years,0.2,Uninformative reviewer,2019,Random,-1.3128888
+Future years,0.2,Uninformative reviewer,2020,Random,-1.5400265
+Future years,0.2,Uninformative reviewer,2021,Random,-2.0328298
+Future years,0.2,Uninformative reviewer,2022,Random,-1.5
+Future years,0.2,Uninformative reviewer,2023,Random,-1.3606987
+Future years,0.2,Uninformative reviewer,2024,Random,-1.3397722
+Future years,0.2,Uninformative reviewer,2012,Probability uncertainty,-0.95672652
+Future years,0.2,Uninformative reviewer,2013,Probability uncertainty,-0.029338419
+Future years,0.2,Uninformative reviewer,2014,Probability uncertainty,-0.60365135
+Future years,0.2,Uninformative reviewer,2015,Probability uncertainty,-0.60108488
+Future years,0.2,Uninformative reviewer,2016,Probability uncertainty,-1.5854375
+Future years,0.2,Uninformative reviewer,2017,Probability uncertainty,-0.95377843
+Future years,0.2,Uninformative reviewer,2018,Probability uncertainty,-0.9472457
+Future years,0.2,Uninformative reviewer,2019,Probability uncertainty,-0.94025749
+Future years,0.2,Uninformative reviewer,2020,Probability uncertainty,-0.95827805
+Future years,0.2,Uninformative reviewer,2021,Probability uncertainty,-0.92969204
+Future years,0.2,Uninformative reviewer,2022,Probability uncertainty,-0.80645161
+Future years,0.2,Uninformative reviewer,2023,Probability uncertainty,-1.1499272
+Future years,0.2,Uninformative reviewer,2024,Probability uncertainty,-0.93700447
+Future years,0.2,Uninformative reviewer,2012,Decision-boundary uncertainty,0.16190757
+Future years,0.2,Uninformative reviewer,2013,Decision-boundary uncertainty,0.1613613
+Future years,0.2,Uninformative reviewer,2014,Decision-boundary uncertainty,0.16195524
+Future years,0.2,Uninformative reviewer,2015,Decision-boundary uncertainty,0.2052485
+Future years,0.2,Uninformative reviewer,2016,Decision-boundary uncertainty,0.26423958
+Future years,0.2,Uninformative reviewer,2017,Decision-boundary uncertainty,0.16140866
+Future years,0.2,Uninformative reviewer,2018,Decision-boundary uncertainty,0.16030312
+Future years,0.2,Uninformative reviewer,2019,Decision-boundary uncertainty,0.1591205
+Future years,0.2,Uninformative reviewer,2020,Decision-boundary uncertainty,0.16217013
+Future years,0.2,Uninformative reviewer,2021,Decision-boundary uncertainty,-0.21789657
+Future years,0.2,Uninformative reviewer,2022,Decision-boundary uncertainty,0.014662757
+Future years,0.2,Uninformative reviewer,2023,Decision-boundary uncertainty,0.36390102
+Future years,0.2,Uninformative reviewer,2024,Decision-boundary uncertainty,0.17298544
+Future years,0.2,Uninformative reviewer,2012,High shortfall probability,-1.0008831
+Future years,0.2,Uninformative reviewer,2013,High shortfall probability,-0.029338419
+Future years,0.2,Uninformative reviewer,2014,High shortfall probability,-0.64782097
+Future years,0.2,Uninformative reviewer,2015,High shortfall probability,-0.64506671
+Future years,0.2,Uninformative reviewer,2016,High shortfall probability,-1.6294774
+Future years,0.2,Uninformative reviewer,2017,High shortfall probability,-0.99779897
+Future years,0.2,Uninformative reviewer,2018,High shortfall probability,-0.99096473
+Future years,0.2,Uninformative reviewer,2019,High shortfall probability,-0.98365399
+Future years,0.2,Uninformative reviewer,2020,High shortfall probability,-1.0025063
+Future years,0.2,Uninformative reviewer,2021,High shortfall probability,-0.97327135
+Future years,0.2,Uninformative reviewer,2022,High shortfall probability,-0.85043988
+Future years,0.2,Uninformative reviewer,2023,High shortfall probability,-1.1935953
+Future years,0.2,Uninformative reviewer,2024,High shortfall probability,-0.98025083
+Future years,0.2,Weaker reviewer,2012,Random,-3.2093023
+Future years,0.2,Weaker reviewer,2013,Random,-1.8917412
+Future years,0.2,Weaker reviewer,2014,Random,-2.0400471
+Future years,0.2,Weaker reviewer,2015,Random,-2.0568832
+Future years,0.2,Weaker reviewer,2016,Random,-1.8015267
+Future years,0.2,Weaker reviewer,2017,Random,-1.8795304
+Future years,0.2,Weaker reviewer,2018,Random,-1.8360536
+Future years,0.2,Weaker reviewer,2019,Random,-1.6584696
+Future years,0.2,Weaker reviewer,2020,Random,-1.9342474
+Future years,0.2,Weaker reviewer,2021,Random,-2.136839
+Future years,0.2,Weaker reviewer,2022,Random,-1.8274194
+Future years,0.2,Weaker reviewer,2023,Random,-1.7780204
+Future years,0.2,Weaker reviewer,2024,Random,-1.7028975
+Future years,0.2,Weaker reviewer,2012,Probability uncertainty,-0.72858404
+Future years,0.2,Weaker reviewer,2013,Probability uncertainty,0.044007628
+Future years,0.2,Weaker reviewer,2014,Probability uncertainty,-0.43433451
+Future years,0.2,Weaker reviewer,2015,Probability uncertainty,-0.45447882
+Future years,0.2,Weaker reviewer,2016,Probability uncertainty,-1.2844979
+Future years,0.2,Weaker reviewer,2017,Probability uncertainty,-0.72633896
+Future years,0.2,Weaker reviewer,2018,Probability uncertainty,-0.72136403
+Future years,0.2,Weaker reviewer,2019,Probability uncertainty,-0.71604224
+Future years,0.2,Weaker reviewer,2020,Probability uncertainty,-0.72976559
+Future years,0.2,Weaker reviewer,2021,Probability uncertainty,-0.71179547
+Future years,0.2,Weaker reviewer,2022,Probability uncertainty,-0.56451613
+Future years,0.2,Weaker reviewer,2023,Probability uncertainty,-0.93886463
+Future years,0.2,Weaker reviewer,2024,Probability uncertainty,-0.71356494
+Future years,0.2,Weaker reviewer,2012,Decision-boundary uncertainty,0.036797174
+Future years,0.2,Weaker reviewer,2013,Decision-boundary uncertainty,0.036673023
+Future years,0.2,Weaker reviewer,2014,Decision-boundary uncertainty,0.036808009
+Future years,0.2,Weaker reviewer,2015,Decision-boundary uncertainty,0.058642428
+Future years,0.2,Weaker reviewer,2016,Decision-boundary uncertainty,0.16147974
+Future years,0.2,Weaker reviewer,2017,Decision-boundary uncertainty,0.036683786
+Future years,0.2,Weaker reviewer,2018,Decision-boundary uncertainty,0.036432527
+Future years,0.2,Weaker reviewer,2019,Decision-boundary uncertainty,0.036163749
+Future years,0.2,Weaker reviewer,2020,Decision-boundary uncertainty,0.036856848
+Future years,0.2,Weaker reviewer,2021,Decision-boundary uncertainty,-0.25421267
+Future years,0.2,Weaker reviewer,2022,Decision-boundary uncertainty,-0.073313783
+Future years,0.2,Weaker reviewer,2023,Decision-boundary uncertainty,0.24017467
+Future years,0.2,Weaker reviewer,2024,Decision-boundary uncertainty,0.050454087
+Future years,0.2,Weaker reviewer,2012,High shortfall probability,-0.76538122
+Future years,0.2,Weaker reviewer,2013,High shortfall probability,0.044007628
+Future years,0.2,Weaker reviewer,2014,High shortfall probability,-0.47114252
+Future years,0.2,Weaker reviewer,2015,High shortfall probability,-0.49113033
+Future years,0.2,Weaker reviewer,2016,High shortfall probability,-1.3211979
+Future years,0.2,Weaker reviewer,2017,High shortfall probability,-0.76302274
+Future years,0.2,Weaker reviewer,2018,High shortfall probability,-0.75779656
+Future years,0.2,Weaker reviewer,2019,High shortfall probability,-0.75220599
+Future years,0.2,Weaker reviewer,2020,High shortfall probability,-0.76662244
+Future years,0.2,Weaker reviewer,2021,High shortfall probability,-0.74811156
+Future years,0.2,Weaker reviewer,2022,High shortfall probability,-0.60117302
+Future years,0.2,Weaker reviewer,2023,High shortfall probability,-0.97525473
+Future years,0.2,Weaker reviewer,2024,High shortfall probability,-0.74960358
+Future years + held-out states,0.05,Difficulty and shared errors,2012,Random,0.16816603
+Future years + held-out states,0.05,Difficulty and shared errors,2013,Random,0.3280974
+Future years + held-out states,0.05,Difficulty and shared errors,2014,Random,0.30784452
+Future years + held-out states,0.05,Difficulty and shared errors,2015,Random,0.36818648
+Future years + held-out states,0.05,Difficulty and shared errors,2016,Random,0.38172637
+Future years + held-out states,0.05,Difficulty and shared errors,2017,Random,0.24633309
+Future years + held-out states,0.05,Difficulty and shared errors,2018,Random,0.27723696
+Future years + held-out states,0.05,Difficulty and shared errors,2019,Random,0.49760741
+Future years + held-out states,0.05,Difficulty and shared errors,2020,Random,0.30824709
+Future years + held-out states,0.05,Difficulty and shared errors,2021,Random,0.43640325
+Future years + held-out states,0.05,Difficulty and shared errors,2022,Random,0.3222522
+Future years + held-out states,0.05,Difficulty and shared errors,2023,Random,0.37450364
+Future years + held-out states,0.05,Difficulty and shared errors,2024,Random,0.41868819
+Future years + held-out states,0.05,Difficulty and shared errors,2012,Probability uncertainty,0.4804239
+Future years + held-out states,0.05,Difficulty and shared errors,2013,Probability uncertainty,0.39342819
+Future years + held-out states,0.05,Difficulty and shared errors,2014,Probability uncertainty,0.30977621
+Future years + held-out states,0.05,Difficulty and shared errors,2015,Probability uncertainty,0.5313004
+Future years + held-out states,0.05,Difficulty and shared errors,2016,Probability uncertainty,0.28831474
+Future years + held-out states,0.05,Difficulty and shared errors,2017,Probability uncertainty,0.47894351
+Future years + held-out states,0.05,Difficulty and shared errors,2018,Probability uncertainty,0.47566307
+Future years + held-out states,0.05,Difficulty and shared errors,2019,Probability uncertainty,0.47215391
+Future years + held-out states,0.05,Difficulty and shared errors,2020,Probability uncertainty,0.4897538
+Future years + held-out states,0.05,Difficulty and shared errors,2021,Probability uncertainty,0.75944218
+Future years + held-out states,0.05,Difficulty and shared errors,2022,Probability uncertainty,0.33431085
+Future years + held-out states,0.05,Difficulty and shared errors,2023,Probability uncertainty,0.36128093
+Future years + held-out states,0.05,Difficulty and shared errors,2024,Probability uncertainty,0.3497189
+Future years + held-out states,0.05,Difficulty and shared errors,2012,Decision-boundary uncertainty,-0.29496615
+Future years + held-out states,0.05,Difficulty and shared errors,2013,Decision-boundary uncertainty,-0.29397095
+Future years + held-out states,0.05,Difficulty and shared errors,2014,Decision-boundary uncertainty,-0.21260306
+Future years + held-out states,0.05,Difficulty and shared errors,2015,Decision-boundary uncertainty,-0.22342765
+Future years + held-out states,0.05,Difficulty and shared errors,2016,Decision-boundary uncertainty,-0.27099237
+Future years + held-out states,0.05,Difficulty and shared errors,2017,Decision-boundary uncertainty,-0.29405723
+Future years + held-out states,0.05,Difficulty and shared errors,2018,Decision-boundary uncertainty,-0.29204314
+Future years + held-out states,0.05,Difficulty and shared errors,2019,Decision-boundary uncertainty,-0.28988862
+Future years + held-out states,0.05,Difficulty and shared errors,2020,Decision-boundary uncertainty,-0.30664898
+Future years + held-out states,0.05,Difficulty and shared errors,2021,Decision-boundary uncertainty,-0.36054619
+Future years + held-out states,0.05,Difficulty and shared errors,2022,Decision-boundary uncertainty,-0.25865103
+Future years + held-out states,0.05,Difficulty and shared errors,2023,Decision-boundary uncertainty,-0.22183406
+Future years + held-out states,0.05,Difficulty and shared errors,2024,Decision-boundary uncertainty,-0.19662678
+Future years + held-out states,0.05,Difficulty and shared errors,2012,High shortfall probability,0.36414483
+Future years + held-out states,0.05,Difficulty and shared errors,2013,High shortfall probability,0.4397829
+Future years + held-out states,0.05,Difficulty and shared errors,2014,High shortfall probability,0.1934629
+Future years + held-out states,0.05,Difficulty and shared errors,2015,High shortfall probability,0.39231784
+Future years + held-out states,0.05,Difficulty and shared errors,2016,High shortfall probability,0.17234292
+Future years + held-out states,0.05,Difficulty and shared errors,2017,High shortfall probability,0.36302274
+Future years + held-out states,0.05,Difficulty and shared errors,2018,High shortfall probability,0.36053629
+Future years + held-out states,0.05,Difficulty and shared errors,2019,High shortfall probability,0.35787646
+Future years + held-out states,0.05,Difficulty and shared errors,2020,High shortfall probability,0.37328616
+Future years + held-out states,0.05,Difficulty and shared errors,2021,High shortfall probability,0.64468332
+Future years + held-out states,0.05,Difficulty and shared errors,2022,High shortfall probability,0.21847507
+Future years + held-out states,0.05,Difficulty and shared errors,2023,High shortfall probability,0.22328967
+Future years + held-out states,0.05,Difficulty and shared errors,2024,High shortfall probability,0.23583682
+Future years + held-out states,0.05,Perfect reviewer,2012,Random,-1.1524875
+Future years + held-out states,0.05,Perfect reviewer,2013,Random,-1.094323
+Future years + held-out states,0.05,Perfect reviewer,2014,Random,-1.147821
+Future years + held-out states,0.05,Perfect reviewer,2015,Random,-1.0274153
+Future years + held-out states,0.05,Perfect reviewer,2016,Random,-0.9997064
+Future years + held-out states,0.05,Perfect reviewer,2017,Random,-1.1782832
+Future years + held-out states,0.05,Perfect reviewer,2018,Random,-1.1396094
+Future years + held-out states,0.05,Perfect reviewer,2019,Random,-0.84333864
+Future years + held-out states,0.05,Perfect reviewer,2020,Random,-1.0033908
+Future years + held-out states,0.05,Perfect reviewer,2021,Random,-0.49041255
+Future years + held-out states,0.05,Perfect reviewer,2022,Random,-1.0428152
+Future years + held-out states,0.05,Perfect reviewer,2023,Random,-0.9985444
+Future years + held-out states,0.05,Perfect reviewer,2024,Random,-0.9603575
+Future years + held-out states,0.05,Perfect reviewer,2012,Probability uncertainty,-0.11775096
+Future years + held-out states,0.05,Perfect reviewer,2013,Probability uncertainty,-0.13202288
+Future years + held-out states,0.05,Perfect reviewer,2014,Probability uncertainty,-0.22084806
+Future years + held-out states,0.05,Perfect reviewer,2015,Probability uncertainty,-0.058642428
+Future years + held-out states,0.05,Perfect reviewer,2016,Probability uncertainty,-0.22019965
+Future years + held-out states,0.05,Perfect reviewer,2017,Probability uncertainty,-0.11738811
+Future years + held-out states,0.05,Perfect reviewer,2018,Probability uncertainty,-0.11658409
+Future years + held-out states,0.05,Perfect reviewer,2019,Probability uncertainty,-0.115724
+Future years + held-out states,0.05,Perfect reviewer,2020,Probability uncertainty,-0.11794191
+Future years + held-out states,0.05,Perfect reviewer,2021,Probability uncertainty,0.3050552
+Future years + held-out states,0.05,Perfect reviewer,2022,Probability uncertainty,-0.14662757
+Future years + held-out states,0.05,Perfect reviewer,2023,Probability uncertainty,-0.16011645
+Future years + held-out states,0.05,Perfect reviewer,2024,Probability uncertainty,-0.18740089
+Future years + held-out states,0.05,Perfect reviewer,2012,Decision-boundary uncertainty,-0.42684722
+Future years + held-out states,0.05,Perfect reviewer,2013,Decision-boundary uncertainty,-0.42540707
+Future years + held-out states,0.05,Perfect reviewer,2014,Decision-boundary uncertainty,-0.32391048
+Future years + held-out states,0.05,Perfect reviewer,2015,Decision-boundary uncertainty,-0.33719396
+Future years + held-out states,0.05,Perfect reviewer,2016,Decision-boundary uncertainty,-0.42571932
+Future years + held-out states,0.05,Perfect reviewer,2017,Decision-boundary uncertainty,-0.42553191
+Future years + held-out states,0.05,Perfect reviewer,2018,Decision-boundary uncertainty,-0.42261731
+Future years + held-out states,0.05,Perfect reviewer,2019,Decision-boundary uncertainty,-0.41949949
+Future years + held-out states,0.05,Perfect reviewer,2020,Decision-boundary uncertainty,-0.38331122
+Future years + held-out states,0.05,Perfect reviewer,2021,Decision-boundary uncertainty,-0.47937246
+Future years + held-out states,0.05,Perfect reviewer,2022,Decision-boundary uncertainty,-0.38123167
+Future years + held-out states,0.05,Perfect reviewer,2023,Decision-boundary uncertainty,-0.33478894
+Future years + held-out states,0.05,Perfect reviewer,2024,Decision-boundary uncertainty,-0.30272452
+Future years + held-out states,0.05,Perfect reviewer,2012,High shortfall probability,-0.1913453
+Future years + held-out states,0.05,Perfect reviewer,2013,High shortfall probability,-0.10268447
+Future years + held-out states,0.05,Perfect reviewer,2014,High shortfall probability,-0.29446408
+Future years + held-out states,0.05,Perfect reviewer,2015,High shortfall probability,-0.14660607
+Future years + held-out states,0.05,Perfect reviewer,2016,High shortfall probability,-0.29359953
+Future years + held-out states,0.05,Perfect reviewer,2017,High shortfall probability,-0.19075569
+Future years + held-out states,0.05,Perfect reviewer,2018,High shortfall probability,-0.18944914
+Future years + held-out states,0.05,Perfect reviewer,2019,High shortfall probability,-0.1880515
+Future years + held-out states,0.05,Perfect reviewer,2020,High shortfall probability,-0.19165561
+Future years + held-out states,0.05,Perfect reviewer,2021,High shortfall probability,0.23242301
+Future years + held-out states,0.05,Perfect reviewer,2022,High shortfall probability,-0.21994135
+Future years + held-out states,0.05,Perfect reviewer,2023,High shortfall probability,-0.24745269
+Future years + held-out states,0.05,Perfect reviewer,2024,High shortfall probability,-0.25947816
+Future years + held-out states,0.05,Reference reviewer,2012,Random,-0.96557256
+Future years + held-out states,0.05,Reference reviewer,2013,Random,-0.87138037
+Future years + held-out states,0.05,Reference reviewer,2014,Random,-0.93557126
+Future years + held-out states,0.05,Reference reviewer,2015,Random,-0.81681572
+Future years + held-out states,0.05,Reference reviewer,2016,Random,-0.8020552
+Future years + held-out states,0.05,Reference reviewer,2017,Random,-0.96350697
+Future years + held-out states,0.05,Reference reviewer,2018,Random,-0.93150685
+Future years + held-out states,0.05,Reference reviewer,2019,Random,-0.68570809
+Future years + held-out states,0.05,Reference reviewer,2020,Random,-0.82569659
+Future years + held-out states,0.05,Reference reviewer,2021,Random,-0.47683033
+Future years + held-out states,0.05,Reference reviewer,2022,Random,-0.84938416
+Future years + held-out states,0.05,Reference reviewer,2023,Random,-0.80330422
+Future years + held-out states,0.05,Reference reviewer,2024,Random,-0.75474989
+Future years + held-out states,0.05,Reference reviewer,2012,Probability uncertainty,-0.26788343
+Future years + held-out states,0.05,Reference reviewer,2013,Probability uncertainty,-0.26917999
+Future years + held-out states,0.05,Reference reviewer,2014,Probability uncertainty,-0.37102473
+Future years + held-out states,0.05,Reference reviewer,2015,Probability uncertainty,-0.08356546
+Future years + held-out states,0.05,Reference reviewer,2016,Probability uncertainty,-0.36993541
+Future years + held-out states,0.05,Reference reviewer,2017,Probability uncertainty,-0.26705796
+Future years + held-out states,0.05,Reference reviewer,2018,Probability uncertainty,-0.2652288
+Future years + held-out states,0.05,Reference reviewer,2019,Probability uncertainty,-0.2632721
+Future years + held-out states,0.05,Reference reviewer,2020,Probability uncertainty,-0.25578653
+Future years + held-out states,0.05,Reference reviewer,2021,Probability uncertainty,0.13219059
+Future years + held-out states,0.05,Reference reviewer,2022,Probability uncertainty,-0.271261
+Future years + held-out states,0.05,Reference reviewer,2023,Probability uncertainty,-0.29621543
+Future years + held-out states,0.05,Reference reviewer,2024,Probability uncertainty,-0.34669165
+Future years + held-out states,0.05,Reference reviewer,2012,Decision-boundary uncertainty,-0.40182514
+Future years + held-out states,0.05,Reference reviewer,2013,Decision-boundary uncertainty,-0.40046941
+Future years + held-out states,0.05,Reference reviewer,2014,Decision-boundary uncertainty,-0.29888104
+Future years + held-out states,0.05,Reference reviewer,2015,Decision-boundary uncertainty,-0.31227093
+Future years + held-out states,0.05,Reference reviewer,2016,Decision-boundary uncertainty,-0.38828538
+Future years + held-out states,0.05,Reference reviewer,2017,Decision-boundary uncertainty,-0.40058694
+Future years + held-out states,0.05,Reference reviewer,2018,Decision-boundary uncertainty,-0.39784319
+Future years + held-out states,0.05,Reference reviewer,2019,Decision-boundary uncertainty,-0.39490814
+Future years + held-out states,0.05,Reference reviewer,2020,Decision-boundary uncertainty,-0.38331122
+Future years + held-out states,0.05,Reference reviewer,2021,Decision-boundary uncertainty,-0.46702499
+Future years + held-out states,0.05,Reference reviewer,2022,Decision-boundary uncertainty,-0.35630499
+Future years + held-out states,0.05,Reference reviewer,2023,Decision-boundary uncertainty,-0.31004367
+Future years + held-out states,0.05,Reference reviewer,2024,Decision-boundary uncertainty,-0.27821825
+Future years + held-out states,0.05,Reference reviewer,2012,High shortfall probability,-0.40403297
+Future years + held-out states,0.05,Reference reviewer,2013,High shortfall probability,-0.21490392
+Future years + held-out states,0.05,Reference reviewer,2014,High shortfall probability,-0.50721437
+Future years + held-out states,0.05,Reference reviewer,2015,High shortfall probability,-0.2462982
+Future years + held-out states,0.05,Reference reviewer,2016,High shortfall probability,-0.50572519
+Future years + held-out states,0.05,Reference reviewer,2017,High shortfall probability,-0.40278797
+Future years + held-out states,0.05,Reference reviewer,2018,High shortfall probability,-0.40002915
+Future years + held-out states,0.05,Reference reviewer,2019,High shortfall probability,-0.39707797
+Future years + held-out states,0.05,Reference reviewer,2020,High shortfall probability,-0.39215686
+Future years + held-out states,0.05,Reference reviewer,2021,High shortfall probability,-0.0021789657
+Future years + held-out states,0.05,Reference reviewer,2022,High shortfall probability,-0.4068915
+Future years + held-out states,0.05,Reference reviewer,2023,High shortfall probability,-0.45778748
+Future years + held-out states,0.05,Reference reviewer,2024,High shortfall probability,-0.4800346
+Future years + held-out states,0.05,Uninformative reviewer,2012,Random,-0.71268767
+Future years + held-out states,0.05,Uninformative reviewer,2013,Random,-0.56975209
+Future years + held-out states,0.05,Uninformative reviewer,2014,Random,-0.64840989
+Future years + held-out states,0.05,Uninformative reviewer,2015,Random,-0.53188682
+Future years + held-out states,0.05,Uninformative reviewer,2016,Random,-0.53464474
+Future years + held-out states,0.05,Uninformative reviewer,2017,Random,-0.67292737
+Future years + held-out states,0.05,Uninformative reviewer,2018,Random,-0.64995628
+Future years + held-out states,0.05,Uninformative reviewer,2019,Random,-0.47244322
+Future years + held-out states,0.05,Uninformative reviewer,2020,Random,-0.58528675
+Future years + held-out states,0.05,Uninformative reviewer,2021,Random,-0.45845439
+Future years + held-out states,0.05,Uninformative reviewer,2022,Random,-0.58768328
+Future years + held-out states,0.05,Uninformative reviewer,2023,Random,-0.53915575
+Future years + held-out states,0.05,Uninformative reviewer,2024,Random,-0.47657489
+Future years + held-out states,0.05,Uninformative reviewer,2012,Probability uncertainty,-0.47100383
+Future years + held-out states,0.05,Uninformative reviewer,2013,Probability uncertainty,-0.45474549
+Future years + held-out states,0.05,Uninformative reviewer,2014,Probability uncertainty,-0.57420495
+Future years + held-out states,0.05,Uninformative reviewer,2015,Probability uncertainty,-0.11728486
+Future years + held-out states,0.05,Uninformative reviewer,2016,Probability uncertainty,-0.57251908
+Future years + held-out states,0.05,Uninformative reviewer,2017,Probability uncertainty,-0.46955246
+Future years + held-out states,0.05,Uninformative reviewer,2018,Probability uncertainty,-0.46633635
+Future years + held-out states,0.05,Uninformative reviewer,2019,Probability uncertainty,-0.46289599
+Future years + held-out states,0.05,Uninformative reviewer,2020,Probability uncertainty,-0.44228218
+Future years + held-out states,0.05,Uninformative reviewer,2021,Probability uncertainty,-0.10168507
+Future years + held-out states,0.05,Uninformative reviewer,2022,Probability uncertainty,-0.4398827
+Future years + held-out states,0.05,Uninformative reviewer,2023,Probability uncertainty,-0.48034934
+Future years + held-out states,0.05,Uninformative reviewer,2024,Probability uncertainty,-0.56220268
+Future years + held-out states,0.05,Uninformative reviewer,2012,Decision-boundary uncertainty,-0.36797174
+Future years + held-out states,0.05,Uninformative reviewer,2013,Decision-boundary uncertainty,-0.36673023
+Future years + held-out states,0.05,Uninformative reviewer,2014,Decision-boundary uncertainty,-0.26501767
+Future years + held-out states,0.05,Uninformative reviewer,2015,Decision-boundary uncertainty,-0.27855153
+Future years + held-out states,0.05,Uninformative reviewer,2016,Decision-boundary uncertainty,-0.33763946
+Future years + held-out states,0.05,Uninformative reviewer,2017,Decision-boundary uncertainty,-0.36683786
+Future years + held-out states,0.05,Uninformative reviewer,2018,Decision-boundary uncertainty,-0.36432527
+Future years + held-out states,0.05,Uninformative reviewer,2019,Decision-boundary uncertainty,-0.36163749
+Future years + held-out states,0.05,Uninformative reviewer,2020,Decision-boundary uncertainty,-0.38331122
+Future years + held-out states,0.05,Uninformative reviewer,2021,Decision-boundary uncertainty,-0.45031958
+Future years + held-out states,0.05,Uninformative reviewer,2022,Decision-boundary uncertainty,-0.32258065
+Future years + held-out states,0.05,Uninformative reviewer,2023,Decision-boundary uncertainty,-0.27656477
+Future years + held-out states,0.05,Uninformative reviewer,2024,Decision-boundary uncertainty,-0.24506271
+Future years + held-out states,0.05,Uninformative reviewer,2012,High shortfall probability,-0.69178687
+Future years + held-out states,0.05,Uninformative reviewer,2013,High shortfall probability,-0.36673023
+Future years + held-out states,0.05,Uninformative reviewer,2014,High shortfall probability,-0.795053
+Future years + held-out states,0.05,Uninformative reviewer,2015,High shortfall probability,-0.38117578
+Future years + held-out states,0.05,Uninformative reviewer,2016,High shortfall probability,-0.79271873
+Future years + held-out states,0.05,Uninformative reviewer,2017,High shortfall probability,-0.68965517
+Future years + held-out states,0.05,Uninformative reviewer,2018,High shortfall probability,-0.68493151
+Future years + held-out states,0.05,Uninformative reviewer,2019,High shortfall probability,-0.67987849
+Future years + held-out states,0.05,Uninformative reviewer,2020,High shortfall probability,-0.66342326
+Future years + held-out states,0.05,Uninformative reviewer,2021,High shortfall probability,-0.31958164
+Future years + held-out states,0.05,Uninformative reviewer,2022,High shortfall probability,-0.65982405
+Future years + held-out states,0.05,Uninformative reviewer,2023,High shortfall probability,-0.74235808
+Future years + held-out states,0.05,Uninformative reviewer,2024,High shortfall probability,-0.77843448
+Future years + held-out states,0.05,Weaker reviewer,2012,Random,-0.82263762
+Future years + held-out states,0.05,Weaker reviewer,2013,Random,-0.70089482
+Future years + held-out states,0.05,Weaker reviewer,2014,Random,-0.77326266
+Future years + held-out states,0.05,Weaker reviewer,2015,Random,-0.65576895
+Future years + held-out states,0.05,Weaker reviewer,2016,Random,-0.65091016
+Future years + held-out states,0.05,Weaker reviewer,2017,Random,-0.79926632
+Future years + held-out states,0.05,Weaker reviewer,2018,Random,-0.77236957
+Future years + held-out states,0.05,Weaker reviewer,2019,Random,-0.56516708
+Future years + held-out states,0.05,Weaker reviewer,2020,Random,-0.68981277
+Future years + held-out states,0.05,Weaker reviewer,2021,Random,-0.46644393
+Future years + held-out states,0.05,Weaker reviewer,2022,Random,-0.70146628
+Future years + held-out states,0.05,Weaker reviewer,2023,Random,-0.65400291
+Future years + held-out states,0.05,Weaker reviewer,2024,Random,-0.59752054
+Future years + held-out states,0.05,Weaker reviewer,2012,Probability uncertainty,-0.38269061
+Future years + held-out states,0.05,Weaker reviewer,2013,Probability uncertainty,-0.37406484
+Future years + held-out states,0.05,Weaker reviewer,2014,Probability uncertainty,-0.48586572
+Future years + held-out states,0.05,Weaker reviewer,2015,Probability uncertainty,-0.10262425
+Future years + held-out states,0.05,Weaker reviewer,2016,Probability uncertainty,-0.48443922
+Future years + held-out states,0.05,Weaker reviewer,2017,Probability uncertainty,-0.38151137
+Future years + held-out states,0.05,Weaker reviewer,2018,Probability uncertainty,-0.37889828
+Future years + held-out states,0.05,Weaker reviewer,2019,Probability uncertainty,-0.37610299
+Future years + held-out states,0.05,Weaker reviewer,2020,Probability uncertainty,-0.36119711
+Future years + held-out states,0.05,Weaker reviewer,2021,Probability uncertainty,0
+Future years + held-out states,0.05,Weaker reviewer,2022,Probability uncertainty,-0.36656891
+Future years + held-out states,0.05,Weaker reviewer,2023,Probability uncertainty,-0.40029112
+Future years + held-out states,0.05,Weaker reviewer,2024,Probability uncertainty,-0.46850223
+Future years + held-out states,0.05,Weaker reviewer,2012,Decision-boundary uncertainty,-0.38269061
+Future years + held-out states,0.05,Weaker reviewer,2013,Decision-boundary uncertainty,-0.38139944
+Future years + held-out states,0.05,Weaker reviewer,2014,Decision-boundary uncertainty,-0.27974087
+Future years + held-out states,0.05,Weaker reviewer,2015,Decision-boundary uncertainty,-0.29321214
+Future years + held-out states,0.05,Weaker reviewer,2016,Decision-boundary uncertainty,-0.35965942
+Future years + held-out states,0.05,Weaker reviewer,2017,Decision-boundary uncertainty,-0.38151137
+Future years + held-out states,0.05,Weaker reviewer,2018,Decision-boundary uncertainty,-0.37889828
+Future years + held-out states,0.05,Weaker reviewer,2019,Decision-boundary uncertainty,-0.37610299
+Future years + held-out states,0.05,Weaker reviewer,2020,Decision-boundary uncertainty,-0.38331122
+Future years + held-out states,0.05,Weaker reviewer,2021,Decision-boundary uncertainty,-0.4575828
+Future years + held-out states,0.05,Weaker reviewer,2022,Decision-boundary uncertainty,-0.3372434
+Future years + held-out states,0.05,Weaker reviewer,2023,Decision-boundary uncertainty,-0.29112082
+Future years + held-out states,0.05,Weaker reviewer,2024,Decision-boundary uncertainty,-0.25947816
+Future years + held-out states,0.05,Weaker reviewer,2012,High shortfall probability,-0.56667648
+Future years + held-out states,0.05,Weaker reviewer,2013,High shortfall probability,-0.30071879
+Future years + held-out states,0.05,Weaker reviewer,2014,High shortfall probability,-0.66990577
+Future years + held-out states,0.05,Weaker reviewer,2015,High shortfall probability,-0.32253335
+Future years + held-out states,0.05,Weaker reviewer,2016,High shortfall probability,-0.66793893
+Future years + held-out states,0.05,Weaker reviewer,2017,High shortfall probability,-0.5649303
+Future years + held-out states,0.05,Weaker reviewer,2018,High shortfall probability,-0.56106092
+Future years + held-out states,0.05,Weaker reviewer,2019,High shortfall probability,-0.55692174
+Future years + held-out states,0.05,Weaker reviewer,2020,High shortfall probability,-0.54548135
+Future years + held-out states,0.05,Weaker reviewer,2021,High shortfall probability,-0.18158048
+Future years + held-out states,0.05,Weaker reviewer,2022,High shortfall probability,-0.54985337
+Future years + held-out states,0.05,Weaker reviewer,2023,High shortfall probability,-0.61863173
+Future years + held-out states,0.05,Weaker reviewer,2024,High shortfall probability,-0.6486954
+Future years + held-out states,0.1,Difficulty and shared errors,2012,Random,0.24479246
+Future years + held-out states,0.1,Difficulty and shared errors,2013,Random,0.47291771
+Future years + held-out states,0.1,Difficulty and shared errors,2014,Random,0.31687868
+Future years + held-out states,0.1,Difficulty and shared errors,2015,Random,0.52849729
+Future years + held-out states,0.1,Difficulty and shared errors,2016,Random,0.55365825
+Future years + held-out states,0.1,Difficulty and shared errors,2017,Random,0.48920323
+Future years + held-out states,0.1,Difficulty and shared errors,2018,Random,0.34884873
+Future years + held-out states,0.1,Difficulty and shared errors,2019,Random,0.80180529
+Future years + held-out states,0.1,Difficulty and shared errors,2020,Random,0.38528675
+Future years + held-out states,0.1,Difficulty and shared errors,2021,Random,0.63929692
+Future years + held-out states,0.1,Difficulty and shared errors,2022,Random,0.48878006
+Future years + held-out states,0.1,Difficulty and shared errors,2023,Random,0.54318486
+Future years + held-out states,0.1,Difficulty and shared errors,2024,Random,0.51596367
+Future years + held-out states,0.1,Difficulty and shared errors,2012,Probability uncertainty,1.6720636
+Future years + held-out states,0.1,Difficulty and shared errors,2013,Probability uncertainty,1.5393868
+Future years + held-out states,0.1,Difficulty and shared errors,2014,Probability uncertainty,1.245583
+Future years + held-out states,0.1,Difficulty and shared errors,2015,Probability uncertainty,1.6082686
+Future years + held-out states,0.1,Difficulty and shared errors,2016,Probability uncertainty,1.2953611
+Future years + held-out states,0.1,Difficulty and shared errors,2017,Probability uncertainty,1.6669112
+Future years + held-out states,0.1,Difficulty and shared errors,2018,Probability uncertainty,1.655494
+Future years + held-out states,0.1,Difficulty and shared errors,2019,Probability uncertainty,1.6432808
+Future years + held-out states,0.1,Difficulty and shared errors,2020,Probability uncertainty,1.6747752
+Future years + held-out states,0.1,Difficulty and shared errors,2021,Probability uncertainty,1.6914585
+Future years + held-out states,0.1,Difficulty and shared errors,2022,Probability uncertainty,1.502346
+Future years + held-out states,0.1,Difficulty and shared errors,2023,Probability uncertainty,1.3799127
+Future years + held-out states,0.1,Difficulty and shared errors,2024,Probability uncertainty,1.3553409
+Future years + held-out states,0.1,Difficulty and shared errors,2012,Decision-boundary uncertainty,-0.21577863
+Future years + held-out states,0.1,Difficulty and shared errors,2013,Decision-boundary uncertainty,-0.21505061
+Future years + held-out states,0.1,Difficulty and shared errors,2014,Decision-boundary uncertainty,-0.098056537
+Future years + held-out states,0.1,Difficulty and shared errors,2015,Decision-boundary uncertainty,-0.13311831
+Future years + held-out states,0.1,Difficulty and shared errors,2016,Decision-boundary uncertainty,-0.16764533
+Future years + held-out states,0.1,Difficulty and shared errors,2017,Decision-boundary uncertainty,-0.21511372
+Future years + held-out states,0.1,Difficulty and shared errors,2018,Decision-boundary uncertainty,-0.21364034
+Future years + held-out states,0.1,Difficulty and shared errors,2019,Decision-boundary uncertainty,-0.21206423
+Future years + held-out states,0.1,Difficulty and shared errors,2020,Decision-boundary uncertainty,-0.22438449
+Future years + held-out states,0.1,Difficulty and shared errors,2021,Decision-boundary uncertainty,-0.42184776
+Future years + held-out states,0.1,Difficulty and shared errors,2022,Decision-boundary uncertainty,-0.16803519
+Future years + held-out states,0.1,Difficulty and shared errors,2023,Decision-boundary uncertainty,-0.097234352
+Future years + held-out states,0.1,Difficulty and shared errors,2024,Decision-boundary uncertainty,-0.18826582
+Future years + held-out states,0.1,Difficulty and shared errors,2012,High shortfall probability,1.3929938
+Future years + held-out states,0.1,Difficulty and shared errors,2013,High shortfall probability,1.5393868
+Future years + held-out states,0.1,Difficulty and shared errors,2014,High shortfall probability,0.9664311
+Future years + held-out states,0.1,Difficulty and shared errors,2015,High shortfall probability,1.3303035
+Future years + held-out states,0.1,Difficulty and shared errors,2016,High shortfall probability,1.0170288
+Future years + held-out states,0.1,Difficulty and shared errors,2017,High shortfall probability,1.3887014
+Future years + held-out states,0.1,Difficulty and shared errors,2018,High shortfall probability,1.3791897
+Future years + held-out states,0.1,Difficulty and shared errors,2019,High shortfall probability,1.3690149
+Future years + held-out states,0.1,Difficulty and shared errors,2020,High shortfall probability,1.3952528
+Future years + held-out states,0.1,Difficulty and shared errors,2021,High shortfall probability,1.4160372
+Future years + held-out states,0.1,Difficulty and shared errors,2022,High shortfall probability,1.2243402
+Future years + held-out states,0.1,Difficulty and shared errors,2023,High shortfall probability,1.1039301
+Future years + held-out states,0.1,Difficulty and shared errors,2024,High shortfall probability,1.0820239
+Future years + held-out states,0.1,Perfect reviewer,2012,Random,-2.3573742
+Future years + held-out states,0.1,Perfect reviewer,2013,Random,-2.3881473
+Future years + held-out states,0.1,Perfect reviewer,2014,Random,-2.6325088
+Future years + held-out states,0.1,Perfect reviewer,2015,Random,-2.3401261
+Future years + held-out states,0.1,Perfect reviewer,2016,Random,-2.1711685
+Future years + held-out states,0.1,Perfect reviewer,2017,Random,-2.1461482
+Future years + held-out states,0.1,Perfect reviewer,2018,Random,-2.5001457
+Future years + held-out states,0.1,Perfect reviewer,2019,Random,-1.9218863
+Future years + held-out states,0.1,Perfect reviewer,2020,Random,-2.3022262
+Future years + held-out states,0.1,Perfect reviewer,2021,Random,-1.4134224
+Future years + held-out states,0.1,Perfect reviewer,2022,Random,-2.242522
+Future years + held-out states,0.1,Perfect reviewer,2023,Random,-2.2235808
+Future years + held-out states,0.1,Perfect reviewer,2024,Random,-2.2949402
+Future years + held-out states,0.1,Perfect reviewer,2012,Probability uncertainty,0.72122461
+Future years + held-out states,0.1,Perfect reviewer,2013,Probability uncertainty,0.73346047
+Future years + held-out states,0.1,Perfect reviewer,2014,Probability uncertainty,0.41224971
+Future years + held-out states,0.1,Perfect reviewer,2015,Probability uncertainty,0.67438792
+Future years + held-out states,0.1,Perfect reviewer,2016,Probability uncertainty,0.55783911
+Future years + held-out states,0.1,Perfect reviewer,2017,Probability uncertainty,0.7190022
+Future years + held-out states,0.1,Perfect reviewer,2018,Probability uncertainty,0.71407753
+Future years + held-out states,0.1,Perfect reviewer,2019,Probability uncertainty,0.70880949
+Future years + held-out states,0.1,Perfect reviewer,2020,Probability uncertainty,0.72239422
+Future years + held-out states,0.1,Perfect reviewer,2021,Probability uncertainty,0.82800697
+Future years + held-out states,0.1,Perfect reviewer,2022,Probability uncertainty,0.7771261
+Future years + held-out states,0.1,Perfect reviewer,2023,Probability uncertainty,0.59679767
+Future years + held-out states,0.1,Perfect reviewer,2024,Probability uncertainty,0.4324636
+Future years + held-out states,0.1,Perfect reviewer,2012,Decision-boundary uncertainty,-0.338534
+Future years + held-out states,0.1,Perfect reviewer,2013,Decision-boundary uncertainty,-0.33739181
+Future years + held-out states,0.1,Perfect reviewer,2014,Decision-boundary uncertainty,-0.19140165
+Future years + held-out states,0.1,Perfect reviewer,2015,Decision-boundary uncertainty,-0.26389093
+Future years + held-out states,0.1,Perfect reviewer,2016,Decision-boundary uncertainty,-0.22019965
+Future years + held-out states,0.1,Perfect reviewer,2017,Decision-boundary uncertainty,-0.33749083
+Future years + held-out states,0.1,Perfect reviewer,2018,Decision-boundary uncertainty,-0.33517925
+Future years + held-out states,0.1,Perfect reviewer,2019,Decision-boundary uncertainty,-0.3327065
+Future years + held-out states,0.1,Perfect reviewer,2020,Decision-boundary uncertainty,-0.30959752
+Future years + held-out states,0.1,Perfect reviewer,2021,Decision-boundary uncertainty,-0.56653109
+Future years + held-out states,0.1,Perfect reviewer,2022,Decision-boundary uncertainty,-0.27859238
+Future years + held-out states,0.1,Perfect reviewer,2023,Decision-boundary uncertainty,-0.21834061
+Future years + held-out states,0.1,Perfect reviewer,2024,Decision-boundary uncertainty,-0.30272452
+Future years + held-out states,0.1,Perfect reviewer,2012,High shortfall probability,0.54459817
+Future years + held-out states,0.1,Perfect reviewer,2013,High shortfall probability,0.73346047
+Future years + held-out states,0.1,Perfect reviewer,2014,High shortfall probability,0.23557126
+Future years + held-out states,0.1,Perfect reviewer,2015,High shortfall probability,0.49846064
+Future years + held-out states,0.1,Perfect reviewer,2016,High shortfall probability,0.38167939
+Future years + held-out states,0.1,Perfect reviewer,2017,High shortfall probability,0.54292003
+Future years + held-out states,0.1,Perfect reviewer,2018,High shortfall probability,0.5392014
+Future years + held-out states,0.1,Perfect reviewer,2019,High shortfall probability,0.53522349
+Future years + held-out states,0.1,Perfect reviewer,2020,High shortfall probability,0.54548135
+Future years + held-out states,0.1,Perfect reviewer,2021,High shortfall probability,0.65368972
+Future years + held-out states,0.1,Perfect reviewer,2022,High shortfall probability,0.60117302
+Future years + held-out states,0.1,Perfect reviewer,2023,High shortfall probability,0.42212518
+Future years + held-out states,0.1,Perfect reviewer,2024,High shortfall probability,0.25947816
+Future years + held-out states,0.1,Reference reviewer,2012,Random,-1.9940536
+Future years + held-out states,0.1,Reference reviewer,2013,Random,-1.9435089
+Future years + held-out states,0.1,Reference reviewer,2014,Random,-2.2135159
+Future years + held-out states,0.1,Reference reviewer,2015,Random,-1.8969946
+Future years + held-out states,0.1,Reference reviewer,2016,Random,-1.8038168
+Future years + held-out states,0.1,Reference reviewer,2017,Random,-1.7964197
+Future years + held-out states,0.1,Reference reviewer,2018,Random,-2.0901341
+Future years + held-out states,0.1,Reference reviewer,2019,Random,-1.610068
+Future years + held-out states,0.1,Reference reviewer,2020,Random,-1.9450833
+Future years + held-out states,0.1,Reference reviewer,2021,Random,-1.3153835
+Future years + held-out states,0.1,Reference reviewer,2022,Random,-1.8653812
+Future years + held-out states,0.1,Reference reviewer,2023,Random,-1.835575
+Future years + held-out states,0.1,Reference reviewer,2024,Random,-1.8859305
+Future years + held-out states,0.1,Reference reviewer,2012,Probability uncertainty,0.47100383
+Future years + held-out states,0.1,Reference reviewer,2013,Probability uncertainty,0.52149039
+Future years + held-out states,0.1,Reference reviewer,2014,Probability uncertainty,0.16195524
+Future years + held-out states,0.1,Reference reviewer,2015,Probability uncertainty,0.61208034
+Future years + held-out states,0.1,Reference reviewer,2016,Probability uncertainty,0.28332355
+Future years + held-out states,0.1,Reference reviewer,2017,Probability uncertainty,0.46955246
+Future years + held-out states,0.1,Reference reviewer,2018,Probability uncertainty,0.46633635
+Future years + held-out states,0.1,Reference reviewer,2019,Probability uncertainty,0.46289599
+Future years + held-out states,0.1,Reference reviewer,2020,Probability uncertainty,0.47176765
+Future years + held-out states,0.1,Reference reviewer,2021,Probability uncertainty,0.55636258
+Future years + held-out states,0.1,Reference reviewer,2022,Probability uncertainty,0.61510264
+Future years + held-out states,0.1,Reference reviewer,2023,Probability uncertainty,0.34934498
+Future years + held-out states,0.1,Reference reviewer,2024,Probability uncertainty,0.17514776
+Future years + held-out states,0.1,Reference reviewer,2012,Decision-boundary uncertainty,-0.30100088
+Future years + held-out states,0.1,Reference reviewer,2013,Decision-boundary uncertainty,-0.29998533
+Future years + held-out states,0.1,Reference reviewer,2014,Decision-boundary uncertainty,-0.15385748
+Future years + held-out states,0.1,Reference reviewer,2015,Decision-boundary uncertainty,-0.21404486
+Future years + held-out states,0.1,Reference reviewer,2016,Decision-boundary uncertainty,-0.20772167
+Future years + held-out states,0.1,Reference reviewer,2017,Decision-boundary uncertainty,-0.30007337
+Future years + held-out states,0.1,Reference reviewer,2018,Decision-boundary uncertainty,-0.29801807
+Future years + held-out states,0.1,Reference reviewer,2019,Decision-boundary uncertainty,-0.29581947
+Future years + held-out states,0.1,Reference reviewer,2020,Decision-boundary uncertainty,-0.29706619
+Future years + held-out states,0.1,Reference reviewer,2021,Decision-boundary uncertainty,-0.54183614
+Future years + held-out states,0.1,Reference reviewer,2022,Decision-boundary uncertainty,-0.24120235
+Future years + held-out states,0.1,Reference reviewer,2023,Decision-boundary uncertainty,-0.16885007
+Future years + held-out states,0.1,Reference reviewer,2024,Decision-boundary uncertainty,-0.26596511
+Future years + held-out states,0.1,Reference reviewer,2012,High shortfall probability,0.14424492
+Future years + held-out states,0.1,Reference reviewer,2013,High shortfall probability,0.52149039
+Future years + held-out states,0.1,Reference reviewer,2014,High shortfall probability,-0.16489988
+Future years + held-out states,0.1,Reference reviewer,2015,High shortfall probability,0.28661487
+Future years + held-out states,0.1,Reference reviewer,2016,High shortfall probability,-0.042571932
+Future years + held-out states,0.1,Reference reviewer,2017,High shortfall probability,0.14380044
+Future years + held-out states,0.1,Reference reviewer,2018,High shortfall probability,0.14281551
+Future years + held-out states,0.1,Reference reviewer,2019,High shortfall probability,0.1417619
+Future years + held-out states,0.1,Reference reviewer,2020,High shortfall probability,0.14447884
+Future years + held-out states,0.1,Reference reviewer,2021,High shortfall probability,0.23387565
+Future years + held-out states,0.1,Reference reviewer,2022,High shortfall probability,0.28958944
+Future years + held-out states,0.1,Reference reviewer,2023,High shortfall probability,0.026200873
+Future years + held-out states,0.1,Reference reviewer,2024,High shortfall probability,-0.14487531
+Future years + held-out states,0.1,Uninformative reviewer,2012,Random,-1.5025022
+Future years + held-out states,0.1,Uninformative reviewer,2013,Random,-1.3419393
+Future years + held-out states,0.1,Uninformative reviewer,2014,Random,-1.6466431
+Future years + held-out states,0.1,Uninformative reviewer,2015,Random,-1.2974637
+Future years + held-out states,0.1,Uninformative reviewer,2016,Random,-1.3068115
+Future years + held-out states,0.1,Uninformative reviewer,2017,Random,-1.3232575
+Future years + held-out states,0.1,Uninformative reviewer,2018,Random,-1.5354124
+Future years + held-out states,0.1,Uninformative reviewer,2019,Random,-1.1881962
+Future years + held-out states,0.1,Uninformative reviewer,2020,Random,-1.46189
+Future years + held-out states,0.1,Uninformative reviewer,2021,Random,-1.1827426
+Future years + held-out states,0.1,Uninformative reviewer,2022,Random,-1.355132
+Future years + held-out states,0.1,Uninformative reviewer,2023,Random,-1.3106259
+Future years + held-out states,0.1,Uninformative reviewer,2024,Random,-1.3325645
+Future years + held-out states,0.1,Uninformative reviewer,2012,Probability uncertainty,0.13246983
+Future years + held-out states,0.1,Uninformative reviewer,2013,Probability uncertainty,0.23470735
+Future years + held-out states,0.1,Uninformative reviewer,2014,Probability uncertainty,-0.17667845
+Future years + held-out states,0.1,Uninformative reviewer,2015,Probability uncertainty,0.52778185
+Future years + held-out states,0.1,Uninformative reviewer,2016,Probability uncertainty,-0.088079859
+Future years + held-out states,0.1,Uninformative reviewer,2017,Probability uncertainty,0.13206163
+Future years + held-out states,0.1,Uninformative reviewer,2018,Probability uncertainty,0.1311571
+Future years + held-out states,0.1,Uninformative reviewer,2019,Probability uncertainty,0.1301895
+Future years + held-out states,0.1,Uninformative reviewer,2020,Probability uncertainty,0.13268465
+Future years + held-out states,0.1,Uninformative reviewer,2021,Probability uncertainty,0.1888437
+Future years + held-out states,0.1,Uninformative reviewer,2022,Probability uncertainty,0.39589443
+Future years + held-out states,0.1,Uninformative reviewer,2023,Probability uncertainty,0.014556041
+Future years + held-out states,0.1,Uninformative reviewer,2024,Probability uncertainty,-0.17298544
+Future years + held-out states,0.1,Uninformative reviewer,2012,Decision-boundary uncertainty,-0.25022078
+Future years + held-out states,0.1,Uninformative reviewer,2013,Decision-boundary uncertainty,-0.24937656
+Future years + held-out states,0.1,Uninformative reviewer,2014,Decision-boundary uncertainty,-0.10306243
+Future years + held-out states,0.1,Uninformative reviewer,2015,Decision-boundary uncertainty,-0.14660607
+Future years + held-out states,0.1,Uninformative reviewer,2016,Decision-boundary uncertainty,-0.19083969
+Future years + held-out states,0.1,Uninformative reviewer,2017,Decision-boundary uncertainty,-0.24944974
+Future years + held-out states,0.1,Uninformative reviewer,2018,Decision-boundary uncertainty,-0.24774118
+Future years + held-out states,0.1,Uninformative reviewer,2019,Decision-boundary uncertainty,-0.2459135
+Future years + held-out states,0.1,Uninformative reviewer,2020,Decision-boundary uncertainty,-0.28011204
+Future years + held-out states,0.1,Uninformative reviewer,2021,Decision-boundary uncertainty,-0.50842533
+Future years + held-out states,0.1,Uninformative reviewer,2022,Decision-boundary uncertainty,-0.19061584
+Future years + held-out states,0.1,Uninformative reviewer,2023,Decision-boundary uncertainty,-0.10189229
+Future years + held-out states,0.1,Uninformative reviewer,2024,Decision-boundary uncertainty,-0.2162318
+Future years + held-out states,0.1,Uninformative reviewer,2012,High shortfall probability,-0.39740948
+Future years + held-out states,0.1,Uninformative reviewer,2013,High shortfall probability,0.23470735
+Future years + held-out states,0.1,Uninformative reviewer,2014,High shortfall probability,-0.70671378
+Future years + held-out states,0.1,Uninformative reviewer,2015,High shortfall probability,0
+Future years + held-out states,0.1,Uninformative reviewer,2016,High shortfall probability,-0.61655901
+Future years + held-out states,0.1,Uninformative reviewer,2017,High shortfall probability,-0.39618489
+Future years + held-out states,0.1,Uninformative reviewer,2018,High shortfall probability,-0.39347129
+Future years + held-out states,0.1,Uninformative reviewer,2019,High shortfall probability,-0.39056849
+Future years + held-out states,0.1,Uninformative reviewer,2020,High shortfall probability,-0.39805396
+Future years + held-out states,0.1,Uninformative reviewer,2021,High shortfall probability,-0.33410808
+Future years + held-out states,0.1,Uninformative reviewer,2022,High shortfall probability,-0.13196481
+Future years + held-out states,0.1,Uninformative reviewer,2023,High shortfall probability,-0.50946143
+Future years + held-out states,0.1,Uninformative reviewer,2024,High shortfall probability,-0.69194176
+Future years + held-out states,0.1,Weaker reviewer,2012,Random,-1.7162202
+Future years + held-out states,0.1,Weaker reviewer,2013,Random,-1.6034913
+Future years + held-out states,0.1,Weaker reviewer,2014,Random,-1.8931095
+Future years + held-out states,0.1,Weaker reviewer,2015,Random,-1.5581293
+Future years + held-out states,0.1,Weaker reviewer,2016,Random,-1.5229008
+Future years + held-out states,0.1,Weaker reviewer,2017,Random,-1.5289802
+Future years + held-out states,0.1,Weaker reviewer,2018,Random,-1.7765957
+Future years + held-out states,0.1,Weaker reviewer,2019,Random,-1.3716187
+Future years + held-out states,0.1,Weaker reviewer,2020,Random,-1.6719741
+Future years + held-out states,0.1,Weaker reviewer,2021,Random,-1.2404126
+Future years + held-out states,0.1,Weaker reviewer,2022,Random,-1.5769795
+Future years + held-out states,0.1,Weaker reviewer,2023,Random,-1.5388646
+Future years + held-out states,0.1,Weaker reviewer,2024,Random,-1.5731584
+Future years + held-out states,0.1,Weaker reviewer,2012,Probability uncertainty,0.27965852
+Future years + held-out states,0.1,Weaker reviewer,2013,Probability uncertainty,0.35939563
+Future years + held-out states,0.1,Weaker reviewer,2014,Probability uncertainty,-0.029446408
+Future years + held-out states,0.1,Weaker reviewer,2015,Probability uncertainty,0.56443337
+Future years + held-out states,0.1,Weaker reviewer,2016,Probability uncertainty,0.073399883
+Future years + held-out states,0.1,Weaker reviewer,2017,Probability uncertainty,0.27879677
+Future years + held-out states,0.1,Weaker reviewer,2018,Probability uncertainty,0.2768872
+Future years + held-out states,0.1,Weaker reviewer,2019,Probability uncertainty,0.2748445
+Future years + held-out states,0.1,Weaker reviewer,2020,Probability uncertainty,0.28011204
+Future years + held-out states,0.1,Weaker reviewer,2021,Probability uncertainty,0.34863451
+Future years + held-out states,0.1,Weaker reviewer,2022,Probability uncertainty,0.49120235
+Future years + held-out states,0.1,Weaker reviewer,2023,Probability uncertainty,0.16011645
+Future years + held-out states,0.1,Weaker reviewer,2024,Probability uncertainty,-0.02162318
+Future years + held-out states,0.1,Weaker reviewer,2012,Decision-boundary uncertainty,-0.27229909
+Future years + held-out states,0.1,Weaker reviewer,2013,Decision-boundary uncertainty,-0.27138037
+Future years + held-out states,0.1,Weaker reviewer,2014,Decision-boundary uncertainty,-0.12514723
+Future years + held-out states,0.1,Weaker reviewer,2015,Decision-boundary uncertainty,-0.17592728
+Future years + held-out states,0.1,Weaker reviewer,2016,Decision-boundary uncertainty,-0.19817968
+Future years + held-out states,0.1,Weaker reviewer,2017,Decision-boundary uncertainty,-0.27146001
+Future years + held-out states,0.1,Weaker reviewer,2018,Decision-boundary uncertainty,-0.2696007
+Future years + held-out states,0.1,Weaker reviewer,2019,Decision-boundary uncertainty,-0.26761175
+Future years + held-out states,0.1,Weaker reviewer,2020,Decision-boundary uncertainty,-0.28748341
+Future years + held-out states,0.1,Weaker reviewer,2021,Decision-boundary uncertainty,-0.52295177
+Future years + held-out states,0.1,Weaker reviewer,2022,Decision-boundary uncertainty,-0.21260997
+Future years + held-out states,0.1,Weaker reviewer,2023,Decision-boundary uncertainty,-0.13100437
+Future years + held-out states,0.1,Weaker reviewer,2024,Decision-boundary uncertainty,-0.23785498
+Future years + held-out states,0.1,Weaker reviewer,2012,High shortfall probability,-0.16190757
+Future years + held-out states,0.1,Weaker reviewer,2013,High shortfall probability,0.35939563
+Future years + held-out states,0.1,Weaker reviewer,2014,High shortfall probability,-0.47114252
+Future years + held-out states,0.1,Weaker reviewer,2015,High shortfall probability,0.12461516
+Future years + held-out states,0.1,Weaker reviewer,2016,High shortfall probability,-0.36699941
+Future years + held-out states,0.1,Weaker reviewer,2017,High shortfall probability,-0.16140866
+Future years + held-out states,0.1,Weaker reviewer,2018,High shortfall probability,-0.16030312
+Future years + held-out states,0.1,Weaker reviewer,2019,High shortfall probability,-0.1591205
+Future years + held-out states,0.1,Weaker reviewer,2020,High shortfall probability,-0.16217013
+Future years + held-out states,0.1,Weaker reviewer,2021,High shortfall probability,-0.087158629
+Future years + held-out states,0.1,Weaker reviewer,2022,High shortfall probability,0.051319648
+Future years + held-out states,0.1,Weaker reviewer,2023,High shortfall probability,-0.27656477
+Future years + held-out states,0.1,Weaker reviewer,2024,High shortfall probability,-0.45408678
+Future years + held-out states,0.2,Difficulty and shared errors,2012,Random,-0.29117457
+Future years + held-out states,0.2,Difficulty and shared errors,2013,Random,0.44381986
+Future years + held-out states,0.2,Difficulty and shared errors,2014,Random,0.19517079
+Future years + held-out states,0.2,Difficulty and shared errors,2015,Random,0.55820554
+Future years + held-out states,0.2,Difficulty and shared errors,2016,Random,0.6421374
+Future years + held-out states,0.2,Difficulty and shared errors,2017,Random,0.77604696
+Future years + held-out states,0.2,Difficulty and shared errors,2018,Random,0.36175459
+Future years + held-out states,0.2,Difficulty and shared errors,2019,Random,0.65141617
+Future years + held-out states,0.2,Difficulty and shared errors,2020,Random,0.43606664
+Future years + held-out states,0.2,Difficulty and shared errors,2021,Random,1.0534805
+Future years + held-out states,0.2,Difficulty and shared errors,2022,Random,0.44502639
+Future years + held-out states,0.2,Difficulty and shared errors,2023,Random,0.49113828
+Future years + held-out states,0.2,Difficulty and shared errors,2024,Random,0.54312239
+Future years + held-out states,0.2,Difficulty and shared errors,2012,Probability uncertainty,2.6641154
+Future years + held-out states,0.2,Difficulty and shared errors,2013,Probability uncertainty,2.5404137
+Future years + held-out states,0.2,Difficulty and shared errors,2014,Probability uncertainty,1.9372792
+Future years + held-out states,0.2,Difficulty and shared errors,2015,Probability uncertainty,2.3281044
+Future years + held-out states,0.2,Difficulty and shared errors,2016,Probability uncertainty,2.1785085
+Future years + held-out states,0.2,Difficulty and shared errors,2017,Probability uncertainty,2.6559061
+Future years + held-out states,0.2,Difficulty and shared errors,2018,Probability uncertainty,2.637715
+Future years + held-out states,0.2,Difficulty and shared errors,2019,Probability uncertainty,2.6182555
+Future years + held-out states,0.2,Difficulty and shared errors,2020,Probability uncertainty,2.6684358
+Future years + held-out states,0.2,Difficulty and shared errors,2021,Probability uncertainty,2.6292853
+Future years + held-out states,0.2,Difficulty and shared errors,2022,Probability uncertainty,2.3636364
+Future years + held-out states,0.2,Difficulty and shared errors,2023,Probability uncertainty,1.9941776
+Future years + held-out states,0.2,Difficulty and shared errors,2024,Probability uncertainty,2.5348133
+Future years + held-out states,0.2,Difficulty and shared errors,2012,Decision-boundary uncertainty,-0.86399764
+Future years + held-out states,0.2,Difficulty and shared errors,2013,Decision-boundary uncertainty,-0.86108259
+Future years + held-out states,0.2,Difficulty and shared errors,2014,Decision-boundary uncertainty,-0.72290931
+Future years + held-out states,0.2,Difficulty and shared errors,2015,Decision-boundary uncertainty,-0.68465034
+Future years + held-out states,0.2,Difficulty and shared errors,2016,Decision-boundary uncertainty,-0.69759248
+Future years + held-out states,0.2,Difficulty and shared errors,2017,Decision-boundary uncertainty,-0.86133529
+Future years + held-out states,0.2,Difficulty and shared errors,2018,Decision-boundary uncertainty,-0.85543573
+Future years + held-out states,0.2,Difficulty and shared errors,2019,Decision-boundary uncertainty,-0.84912484
+Future years + held-out states,0.2,Difficulty and shared errors,2020,Decision-boundary uncertainty,-0.87689813
+Future years + held-out states,0.2,Difficulty and shared errors,2021,Decision-boundary uncertainty,-0.82364904
+Future years + held-out states,0.2,Difficulty and shared errors,2022,Decision-boundary uncertainty,-0.80234604
+Future years + held-out states,0.2,Difficulty and shared errors,2023,Decision-boundary uncertainty,-0.62183406
+Future years + held-out states,0.2,Difficulty and shared errors,2024,Decision-boundary uncertainty,-0.77785786
+Future years + held-out states,0.2,Difficulty and shared errors,2012,High shortfall probability,2.5013247
+Future years + held-out states,0.2,Difficulty and shared errors,2013,High shortfall probability,2.5404137
+Future years + held-out states,0.2,Difficulty and shared errors,2014,High shortfall probability,1.7744405
+Future years + held-out states,0.2,Difficulty and shared errors,2015,High shortfall probability,2.1659581
+Future years + held-out states,0.2,Difficulty and shared errors,2016,High shortfall probability,2.016148
+Future years + held-out states,0.2,Difficulty and shared errors,2017,High shortfall probability,2.493617
+Future years + held-out states,0.2,Difficulty and shared errors,2018,High shortfall probability,2.4765375
+Future years + held-out states,0.2,Difficulty and shared errors,2019,High shortfall probability,2.458267
+Future years + held-out states,0.2,Difficulty and shared errors,2020,High shortfall probability,2.5053811
+Future years + held-out states,0.2,Difficulty and shared errors,2021,High shortfall probability,2.4686229
+Future years + held-out states,0.2,Difficulty and shared errors,2022,High shortfall probability,2.2014663
+Future years + held-out states,0.2,Difficulty and shared errors,2023,High shortfall probability,1.8331878
+Future years + held-out states,0.2,Difficulty and shared errors,2024,High shortfall probability,2.3753784
+Future years + held-out states,0.2,Perfect reviewer,2012,Random,-4.9384751
+Future years + held-out states,0.2,Perfect reviewer,2013,Random,-4.3899076
+Future years + held-out states,0.2,Perfect reviewer,2014,Random,-4.7879859
+Future years + held-out states,0.2,Perfect reviewer,2015,Random,-4.2864683
+Future years + held-out states,0.2,Perfect reviewer,2016,Random,-3.9773928
+Future years + held-out states,0.2,Perfect reviewer,2017,Random,-3.7288335
+Future years + held-out states,0.2,Perfect reviewer,2018,Random,-4.2424949
+Future years + held-out states,0.2,Perfect reviewer,2019,Random,-4.1938377
+Future years + held-out states,0.2,Perfect reviewer,2020,Random,-4.1232493
+Future years + held-out states,0.2,Perfect reviewer,2021,Random,-2.4198141
+Future years + held-out states,0.2,Perfect reviewer,2022,Random,-4.1900293
+Future years + held-out states,0.2,Perfect reviewer,2023,Random,-4.2154294
+Future years + held-out states,0.2,Perfect reviewer,2024,Random,-4.1597232
+Future years + held-out states,0.2,Perfect reviewer,2012,Probability uncertainty,1.3246983
+Future years + held-out states,0.2,Perfect reviewer,2013,Probability uncertainty,1.4522517
+Future years + held-out states,0.2,Perfect reviewer,2014,Probability uncertainty,0.85394582
+Future years + held-out states,0.2,Perfect reviewer,2015,Probability uncertainty,1.1142061
+Future years + held-out states,0.2,Perfect reviewer,2016,Probability uncertainty,0.96887845
+Future years + held-out states,0.2,Perfect reviewer,2017,Probability uncertainty,1.3206163
+Future years + held-out states,0.2,Perfect reviewer,2018,Probability uncertainty,1.311571
+Future years + held-out states,0.2,Perfect reviewer,2019,Probability uncertainty,1.301895
+Future years + held-out states,0.2,Perfect reviewer,2020,Probability uncertainty,1.3268465
+Future years + held-out states,0.2,Perfect reviewer,2021,Probability uncertainty,1.3073794
+Future years + held-out states,0.2,Perfect reviewer,2022,Probability uncertainty,1.2609971
+Future years + held-out states,0.2,Perfect reviewer,2023,Probability uncertainty,0.94614265
+Future years + held-out states,0.2,Perfect reviewer,2024,Probability uncertainty,1.2973908
+Future years + held-out states,0.2,Perfect reviewer,2012,Decision-boundary uncertainty,-0.89785105
+Future years + held-out states,0.2,Perfect reviewer,2013,Decision-boundary uncertainty,-0.89482177
+Future years + held-out states,0.2,Perfect reviewer,2014,Decision-boundary uncertainty,-0.72143698
+Future years + held-out states,0.2,Perfect reviewer,2015,Decision-boundary uncertainty,-0.67438792
+Future years + held-out states,0.2,Perfect reviewer,2016,Decision-boundary uncertainty,-0.71931885
+Future years + held-out states,0.2,Perfect reviewer,2017,Decision-boundary uncertainty,-0.89508437
+Future years + held-out states,0.2,Perfect reviewer,2018,Decision-boundary uncertainty,-0.88895366
+Future years + held-out states,0.2,Perfect reviewer,2019,Decision-boundary uncertainty,-0.88239549
+Future years + held-out states,0.2,Perfect reviewer,2020,Decision-boundary uncertainty,-0.89930709
+Future years + held-out states,0.2,Perfect reviewer,2021,Decision-boundary uncertainty,-0.85705985
+Future years + held-out states,0.2,Perfect reviewer,2022,Decision-boundary uncertainty,-0.85043988
+Future years + held-out states,0.2,Perfect reviewer,2023,Decision-boundary uncertainty,-0.62590975
+Future years + held-out states,0.2,Perfect reviewer,2024,Decision-boundary uncertainty,-0.89375811
+Future years + held-out states,0.2,Perfect reviewer,2012,High shortfall probability,1.2216662
+Future years + held-out states,0.2,Perfect reviewer,2013,High shortfall probability,1.4522517
+Future years + held-out states,0.2,Perfect reviewer,2014,High shortfall probability,0.75088339
+Future years + held-out states,0.2,Perfect reviewer,2015,High shortfall probability,1.0115819
+Future years + held-out states,0.2,Perfect reviewer,2016,High shortfall probability,0.86611861
+Future years + held-out states,0.2,Perfect reviewer,2017,High shortfall probability,1.2179017
+Future years + held-out states,0.2,Perfect reviewer,2018,High shortfall probability,1.2095599
+Future years + held-out states,0.2,Perfect reviewer,2019,High shortfall probability,1.2006365
+Future years + held-out states,0.2,Perfect reviewer,2020,High shortfall probability,1.2236474
+Future years + held-out states,0.2,Perfect reviewer,2021,High shortfall probability,1.2056944
+Future years + held-out states,0.2,Perfect reviewer,2022,High shortfall probability,1.1583578
+Future years + held-out states,0.2,Perfect reviewer,2023,High shortfall probability,0.84425036
+Future years + held-out states,0.2,Perfect reviewer,2024,High shortfall probability,1.1964826
+Future years + held-out states,0.2,Reference reviewer,2012,Random,-4.4090079
+Future years + held-out states,0.2,Reference reviewer,2013,Random,-3.8158427
+Future years + held-out states,0.2,Reference reviewer,2014,Random,-4.2723793
+Future years + held-out states,0.2,Reference reviewer,2015,Random,-3.720217
+Future years + held-out states,0.2,Reference reviewer,2016,Random,-3.5321785
+Future years + held-out states,0.2,Reference reviewer,2017,Random,-3.3843434
+Future years + held-out states,0.2,Reference reviewer,2018,Random,-3.8087001
+Future years + held-out states,0.2,Reference reviewer,2019,Random,-3.7661941
+Future years + held-out states,0.2,Reference reviewer,2020,Random,-3.7287631
+Future years + held-out states,0.2,Reference reviewer,2021,Random,-2.4035154
+Future years + held-out states,0.2,Reference reviewer,2022,Random,-3.7331232
+Future years + held-out states,0.2,Reference reviewer,2023,Random,-3.7410626
+Future years + held-out states,0.2,Reference reviewer,2024,Random,-3.6771948
+Future years + held-out states,0.2,Reference reviewer,2012,Probability uncertainty,0.8242567
+Future years + held-out states,0.2,Reference reviewer,2013,Probability uncertainty,1.0906557
+Future years + held-out states,0.2,Reference reviewer,2014,Probability uncertainty,0.36587161
+Future years + held-out states,0.2,Reference reviewer,2015,Probability uncertainty,0.86497581
+Future years + held-out states,0.2,Reference reviewer,2016,Probability uncertainty,0.46975925
+Future years + held-out states,0.2,Reference reviewer,2017,Probability uncertainty,0.8217168
+Future years + held-out states,0.2,Reference reviewer,2018,Probability uncertainty,0.8160886
+Future years + held-out states,0.2,Reference reviewer,2019,Probability uncertainty,0.81006799
+Future years + held-out states,0.2,Reference reviewer,2020,Probability uncertainty,0.8255934
+Future years + held-out states,0.2,Reference reviewer,2021,Probability uncertainty,0.81348053
+Future years + held-out states,0.2,Reference reviewer,2022,Probability uncertainty,0.88709677
+Future years + held-out states,0.2,Reference reviewer,2023,Probability uncertainty,0.45123726
+Future years + held-out states,0.2,Reference reviewer,2024,Probability uncertainty,0.78275912
+Future years + held-out states,0.2,Reference reviewer,2012,Decision-boundary uncertainty,-0.96040624
+Future years + held-out states,0.2,Reference reviewer,2013,Decision-boundary uncertainty,-0.95716591
+Future years + held-out states,0.2,Reference reviewer,2014,Decision-boundary uncertainty,-0.7840106
+Future years + held-out states,0.2,Reference reviewer,2015,Decision-boundary uncertainty,-0.7366955
+Future years + held-out states,0.2,Reference reviewer,2016,Decision-boundary uncertainty,-0.76923077
+Future years + held-out states,0.2,Reference reviewer,2017,Decision-boundary uncertainty,-0.95744681
+Future years + held-out states,0.2,Reference reviewer,2018,Decision-boundary uncertainty,-0.95088895
+Future years + held-out states,0.2,Reference reviewer,2019,Decision-boundary uncertainty,-0.94387386
+Future years + held-out states,0.2,Reference reviewer,2020,Decision-boundary uncertainty,-0.97449506
+Future years + held-out states,0.2,Reference reviewer,2021,Decision-boundary uncertainty,-0.91879721
+Future years + held-out states,0.2,Reference reviewer,2022,Decision-boundary uncertainty,-0.90029326
+Future years + held-out states,0.2,Reference reviewer,2023,Decision-boundary uncertainty,-0.67540029
+Future years + held-out states,0.2,Reference reviewer,2024,Decision-boundary uncertainty,-0.91826438
+Future years + held-out states,0.2,Reference reviewer,2012,High shortfall probability,0.63364734
+Future years + held-out states,0.2,Reference reviewer,2013,High shortfall probability,1.0906557
+Future years + held-out states,0.2,Reference reviewer,2014,High shortfall probability,0.17520612
+Future years + held-out states,0.2,Reference reviewer,2015,High shortfall probability,0.67512095
+Future years + held-out states,0.2,Reference reviewer,2016,High shortfall probability,0.27965355
+Future years + held-out states,0.2,Reference reviewer,2017,High shortfall probability,0.63169479
+Future years + held-out states,0.2,Reference reviewer,2018,High shortfall probability,0.62736811
+Future years + held-out states,0.2,Reference reviewer,2019,High shortfall probability,0.62273977
+Future years + held-out states,0.2,Reference reviewer,2020,High shortfall probability,0.63467492
+Future years + held-out states,0.2,Reference reviewer,2021,High shortfall probability,0.62536316
+Future years + held-out states,0.2,Reference reviewer,2022,High shortfall probability,0.69721408
+Future years + held-out states,0.2,Reference reviewer,2023,High shortfall probability,0.26273654
+Future years + held-out states,0.2,Reference reviewer,2024,High shortfall probability,0.596079
+Future years + held-out states,0.2,Uninformative reviewer,2012,Random,-3.69267
+Future years + held-out states,0.2,Uninformative reviewer,2013,Random,-3.0391668
+Future years + held-out states,0.2,Uninformative reviewer,2014,Random,-3.5747939
+Future years + held-out states,0.2,Uninformative reviewer,2015,Random,-2.9541123
+Future years + held-out states,0.2,Uninformative reviewer,2016,Random,-2.9298297
+Future years + held-out states,0.2,Uninformative reviewer,2017,Random,-2.9182685
+Future years + held-out states,0.2,Uninformative reviewer,2018,Random,-3.2218012
+Future years + held-out states,0.2,Uninformative reviewer,2019,Random,-3.1876175
+Future years + held-out states,0.2,Uninformative reviewer,2020,Random,-3.1950464
+Future years + held-out states,0.2,Uninformative reviewer,2021,Random,-2.3814643
+Future years + held-out states,0.2,Uninformative reviewer,2022,Random,-3.114956
+Future years + held-out states,0.2,Uninformative reviewer,2023,Random,-3.0992722
+Future years + held-out states,0.2,Uninformative reviewer,2024,Random,-3.0243621
+Future years + held-out states,0.2,Uninformative reviewer,2012,Probability uncertainty,0.1471887
+Future years + held-out states,0.2,Uninformative reviewer,2013,Probability uncertainty,0.60143758
+Future years + held-out states,0.2,Uninformative reviewer,2014,Probability uncertainty,-0.29446408
+Future years + held-out states,0.2,Uninformative reviewer,2015,Probability uncertainty,0.52778185
+Future years + held-out states,0.2,Uninformative reviewer,2016,Probability uncertainty,-0.20551967
+Future years + held-out states,0.2,Uninformative reviewer,2017,Probability uncertainty,0.14673514
+Future years + held-out states,0.2,Uninformative reviewer,2018,Probability uncertainty,0.14573011
+Future years + held-out states,0.2,Uninformative reviewer,2019,Probability uncertainty,0.144655
+Future years + held-out states,0.2,Uninformative reviewer,2020,Probability uncertainty,0.14742739
+Future years + held-out states,0.2,Uninformative reviewer,2021,Probability uncertainty,0.14526438
+Future years + held-out states,0.2,Uninformative reviewer,2022,Probability uncertainty,0.38123167
+Future years + held-out states,0.2,Uninformative reviewer,2023,Probability uncertainty,-0.21834061
+Future years + held-out states,0.2,Uninformative reviewer,2024,Probability uncertainty,0.08649272
+Future years + held-out states,0.2,Uninformative reviewer,2012,Decision-boundary uncertainty,-1.0450397
+Future years + held-out states,0.2,Uninformative reviewer,2013,Decision-boundary uncertainty,-1.0415139
+Future years + held-out states,0.2,Uninformative reviewer,2014,Decision-boundary uncertainty,-0.86866902
+Future years + held-out states,0.2,Uninformative reviewer,2015,Decision-boundary uncertainty,-0.82099399
+Future years + held-out states,0.2,Uninformative reviewer,2016,Decision-boundary uncertainty,-0.83675866
+Future years + held-out states,0.2,Uninformative reviewer,2017,Decision-boundary uncertainty,-1.0418195
+Future years + held-out states,0.2,Uninformative reviewer,2018,Decision-boundary uncertainty,-1.0346838
+Future years + held-out states,0.2,Uninformative reviewer,2019,Decision-boundary uncertainty,-1.0270505
+Future years + held-out states,0.2,Uninformative reviewer,2020,Decision-boundary uncertainty,-1.07622
+Future years + held-out states,0.2,Uninformative reviewer,2021,Decision-boundary uncertainty,-1.0023242
+Future years + held-out states,0.2,Uninformative reviewer,2022,Decision-boundary uncertainty,-0.96774194
+Future years + held-out states,0.2,Uninformative reviewer,2023,Decision-boundary uncertainty,-0.74235808
+Future years + held-out states,0.2,Uninformative reviewer,2024,Decision-boundary uncertainty,-0.95141992
+Future years + held-out states,0.2,Uninformative reviewer,2012,High shortfall probability,-0.16190757
+Future years + held-out states,0.2,Uninformative reviewer,2013,High shortfall probability,0.60143758
+Future years + held-out states,0.2,Uninformative reviewer,2014,High shortfall probability,-0.60365135
+Future years + held-out states,0.2,Uninformative reviewer,2015,High shortfall probability,0.2199091
+Future years + held-out states,0.2,Uninformative reviewer,2016,High shortfall probability,-0.51379918
+Future years + held-out states,0.2,Uninformative reviewer,2017,High shortfall probability,-0.16140866
+Future years + held-out states,0.2,Uninformative reviewer,2018,High shortfall probability,-0.16030312
+Future years + held-out states,0.2,Uninformative reviewer,2019,High shortfall probability,-0.1591205
+Future years + held-out states,0.2,Uninformative reviewer,2020,High shortfall probability,-0.16217013
+Future years + held-out states,0.2,Uninformative reviewer,2021,High shortfall probability,-0.15979082
+Future years + held-out states,0.2,Uninformative reviewer,2022,High shortfall probability,0.073313783
+Future years + held-out states,0.2,Uninformative reviewer,2023,High shortfall probability,-0.52401747
+Future years + held-out states,0.2,Uninformative reviewer,2024,High shortfall probability,-0.2162318
+Future years + held-out states,0.2,Weaker reviewer,2012,Random,-4.0041213
+Future years + held-out states,0.2,Weaker reviewer,2013,Random,-3.376852
+Future years + held-out states,0.2,Weaker reviewer,2014,Random,-3.8780919
+Future years + held-out states,0.2,Weaker reviewer,2015,Random,-3.2872013
+Future years + held-out states,0.2,Weaker reviewer,2016,Random,-3.1917205
+Future years + held-out states,0.2,Weaker reviewer,2017,Random,-3.1209098
+Future years + held-out states,0.2,Weaker reviewer,2018,Random,-3.4769746
+Future years + held-out states,0.2,Weaker reviewer,2019,Random,-3.4391726
+Future years + held-out states,0.2,Weaker reviewer,2020,Random,-3.4270972
+Future years + held-out states,0.2,Weaker reviewer,2021,Random,-2.3910517
+Future years + held-out states,0.2,Weaker reviewer,2022,Random,-3.3837243
+Future years + held-out states,0.2,Weaker reviewer,2023,Random,-3.3783115
+Future years + held-out states,0.2,Weaker reviewer,2024,Random,-3.3082024
+Future years + held-out states,0.2,Weaker reviewer,2012,Probability uncertainty,0.44156609
+Future years + held-out states,0.2,Weaker reviewer,2013,Probability uncertainty,0.81414112
+Future years + held-out states,0.2,Weaker reviewer,2014,Probability uncertainty,-0.0073616019
+Future years + held-out states,0.2,Weaker reviewer,2015,Probability uncertainty,0.67438792
+Future years + held-out states,0.2,Weaker reviewer,2016,Probability uncertainty,0.088079859
+Future years + held-out states,0.2,Weaker reviewer,2017,Probability uncertainty,0.44020543
+Future years + held-out states,0.2,Weaker reviewer,2018,Probability uncertainty,0.43719032
+Future years + held-out states,0.2,Weaker reviewer,2019,Probability uncertainty,0.43396499
+Future years + held-out states,0.2,Weaker reviewer,2020,Probability uncertainty,0.44228218
+Future years + held-out states,0.2,Weaker reviewer,2021,Probability uncertainty,0.43579314
+Future years + held-out states,0.2,Weaker reviewer,2022,Probability uncertainty,0.60117302
+Future years + held-out states,0.2,Weaker reviewer,2023,Probability uncertainty,0.072780204
+Future years + held-out states,0.2,Weaker reviewer,2024,Probability uncertainty,0.38921724
+Future years + held-out states,0.2,Weaker reviewer,2012,Decision-boundary uncertainty,-1.0082426
+Future years + held-out states,0.2,Weaker reviewer,2013,Decision-boundary uncertainty,-1.0048408
+Future years + held-out states,0.2,Weaker reviewer,2014,Decision-boundary uncertainty,-0.83186101
+Future years + held-out states,0.2,Weaker reviewer,2015,Decision-boundary uncertainty,-0.78434247
+Future years + held-out states,0.2,Weaker reviewer,2016,Decision-boundary uncertainty,-0.80739871
+Future years + held-out states,0.2,Weaker reviewer,2017,Decision-boundary uncertainty,-1.0051357
+Future years + held-out states,0.2,Weaker reviewer,2018,Decision-boundary uncertainty,-0.99825124
+Future years + held-out states,0.2,Weaker reviewer,2019,Decision-boundary uncertainty,-0.99088674
+Future years + held-out states,0.2,Weaker reviewer,2020,Decision-boundary uncertainty,-1.0319917
+Future years + held-out states,0.2,Weaker reviewer,2021,Decision-boundary uncertainty,-0.96600813
+Future years + held-out states,0.2,Weaker reviewer,2022,Decision-boundary uncertainty,-0.93841642
+Future years + held-out states,0.2,Weaker reviewer,2023,Decision-boundary uncertainty,-0.713246
+Future years + held-out states,0.2,Weaker reviewer,2024,Decision-boundary uncertainty,-0.93700447
+Future years + held-out states,0.2,Weaker reviewer,2012,High shortfall probability,0.18398587
+Future years + held-out states,0.2,Weaker reviewer,2013,High shortfall probability,0.81414112
+Future years + held-out states,0.2,Weaker reviewer,2014,High shortfall probability,-0.26501767
+Future years + held-out states,0.2,Weaker reviewer,2015,High shortfall probability,0.4178273
+Future years + held-out states,0.2,Weaker reviewer,2016,High shortfall probability,-0.16881973
+Future years + held-out states,0.2,Weaker reviewer,2017,High shortfall probability,0.18341893
+Future years + held-out states,0.2,Weaker reviewer,2018,High shortfall probability,0.18216263
+Future years + held-out states,0.2,Weaker reviewer,2019,High shortfall probability,0.18081875
+Future years + held-out states,0.2,Weaker reviewer,2020,High shortfall probability,0.18428424
+Future years + held-out states,0.2,Weaker reviewer,2021,High shortfall probability,0.18158048
+Future years + held-out states,0.2,Weaker reviewer,2022,High shortfall probability,0.34457478
+Future years + held-out states,0.2,Weaker reviewer,2023,High shortfall probability,-0.18195051
+Future years + held-out states,0.2,Weaker reviewer,2024,High shortfall probability,0.13694681

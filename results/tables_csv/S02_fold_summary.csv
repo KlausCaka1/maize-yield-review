@@ -1,0 +1,66 @@
+fold,protocol,test_year,test_block,fit_start,fit_end,cal_start,cal_end,n_fit,n_cal,n_test
+2012|All states,Future years,2012,All states,2000,2008,2009,2011,5891,1899,616
+2012|North Central,Future years + held-out states,2012,North Central,2000,2008,2009,2011,4317,1384,171
+2012|Central East,Future years + held-out states,2012,Central East,2000,2008,2009,2011,4195,1351,171
+2012|Western Plains,Future years + held-out states,2012,Western Plains,2000,2008,2009,2011,4532,1474,137
+2012|Great Lakes,Future years + held-out states,2012,Great Lakes,2000,2008,2009,2011,4629,1488,137
+2013|All states,Future years,2013,All states,2000,2009,2010,2012,6517,1889,593
+2013|North Central,Future years + held-out states,2013,North Central,2000,2009,2010,2012,4772,1374,170
+2013|Central East,Future years + held-out states,2013,Central East,2000,2009,2010,2012,4635,1356,165
+2013|Western Plains,Future years + held-out states,2013,Western Plains,2000,2009,2010,2012,5022,1463,131
+2013|Great Lakes,Future years + held-out states,2013,Great Lakes,2000,2009,2010,2012,5122,1474,127
+2014|All states,Future years,2014,All states,2000,2010,2011,2013,7158,1841,618
+2014|North Central,Future years + held-out states,2014,North Central,2000,2010,2011,2013,5240,1329,169
+2014|Central East,Future years + held-out states,2014,Central East,2000,2010,2011,2013,5091,1328,180
+2014|Western Plains,Future years + held-out states,2014,Western Plains,2000,2010,2011,2013,5519,1428,132
+2014|Great Lakes,Future years + held-out states,2014,Great Lakes,2000,2010,2011,2013,5624,1438,137
+2015|All states,Future years,2015,All states,2000,2011,2012,2014,7790,1827,589
+2015|North Central,Future years + held-out states,2015,North Central,2000,2011,2012,2014,5701,1317,165
+2015|Central East,Future years + held-out states,2015,Central East,2000,2011,2012,2014,5546,1311,173
+2015|Western Plains,Future years + held-out states,2015,Western Plains,2000,2011,2012,2014,6006,1427,116
+2015|Great Lakes,Future years + held-out states,2015,Great Lakes,2000,2011,2012,2014,6117,1426,135
+2016|All states,Future years,2016,All states,2000,2012,2013,2015,8406,1800,598
+2016|North Central,Future years + held-out states,2016,North Central,2000,2012,2013,2015,6146,1296,168
+2016|Central East,Future years + held-out states,2016,Central East,2000,2012,2013,2015,5991,1282,170
+2016|Western Plains,Future years + held-out states,2016,Western Plains,2000,2012,2013,2015,6485,1421,127
+2016|Great Lakes,Future years + held-out states,2016,Great Lakes,2000,2012,2013,2015,6596,1401,133
+2017|All states,Future years,2017,All states,2000,2013,2014,2016,8999,1805,595
+2017|North Central,Future years + held-out states,2017,North Central,2000,2013,2014,2016,6569,1303,164
+2017|Central East,Future years + held-out states,2017,Central East,2000,2013,2014,2016,6419,1282,182
+2017|Western Plains,Future years + held-out states,2017,Western Plains,2000,2013,2014,2016,6947,1430,117
+2017|Great Lakes,Future years + held-out states,2017,Great Lakes,2000,2013,2014,2016,7062,1400,132
+2018|All states,Future years,2018,All states,2000,2014,2015,2017,9617,1782,548
+2018|North Central,Future years + held-out states,2018,North Central,2000,2014,2015,2017,7018,1285,148
+2018|Central East,Future years + held-out states,2018,Central East,2000,2014,2015,2017,6857,1257,163
+2018|Western Plains,Future years + held-out states,2018,Western Plains,2000,2014,2015,2017,7433,1422,115
+2018|Great Lakes,Future years + held-out states,2018,Great Lakes,2000,2014,2015,2017,7543,1382,122
+2019|All states,Future years,2019,All states,2000,2015,2016,2018,10206,1741,497
+2019|North Central,Future years + held-out states,2019,North Central,2000,2015,2016,2018,7442,1261,146
+2019|Central East,Future years + held-out states,2019,Central East,2000,2015,2016,2018,7273,1226,144
+2019|Western Plains,Future years + held-out states,2019,Western Plains,2000,2015,2016,2018,7906,1382,92
+2019|Great Lakes,Future years + held-out states,2019,Great Lakes,2000,2015,2016,2018,7997,1354,115
+2020|All states,Future years,2020,All states,2000,2016,2017,2019,10804,1640,627
+2020|North Central,Future years + held-out states,2020,North Central,2000,2016,2017,2019,7872,1182,167
+2020|Central East,Future years + held-out states,2020,Central East,2000,2016,2017,2019,7701,1151,187
+2020|Western Plains,Future years + held-out states,2020,Western Plains,2000,2016,2017,2019,8377,1316,136
+2020|Great Lakes,Future years + held-out states,2020,Great Lakes,2000,2016,2017,2019,8462,1271,137
+2021|All states,Future years,2021,All states,2000,2017,2018,2020,11399,1672,526
+2021|North Central,Future years + held-out states,2021,North Central,2000,2017,2018,2020,8303,1211,151
+2021|Central East,Future years + held-out states,2021,Central East,2000,2017,2018,2020,8114,1178,149
+2021|Western Plains,Future years + held-out states,2021,Western Plains,2000,2017,2018,2020,8855,1329,97
+2021|Great Lakes,Future years + held-out states,2021,Great Lakes,2000,2017,2018,2020,8925,1298,129
+2022|All states,Future years,2022,All states,2000,2018,2019,2021,11947,1650,590
+2022|North Central,Future years + held-out states,2022,North Central,2000,2018,2019,2021,8703,1186,164
+2022|Central East,Future years + held-out states,2022,Central East,2000,2018,2019,2021,8499,1170,174
+2022|Western Plains,Future years + held-out states,2022,Western Plains,2000,2018,2019,2021,9288,1325,117
+2022|Great Lakes,Future years + held-out states,2022,Great Lakes,2000,2018,2019,2021,9351,1269,135
+2023|All states,Future years,2023,All states,2000,2019,2020,2022,12444,1743,540
+2023|North Central,Future years + held-out states,2023,North Central,2000,2019,2020,2022,9054,1261,149
+2023|Central East,Future years + held-out states,2023,Central East,2000,2019,2020,2022,8852,1233,163
+2023|Western Plains,Future years + held-out states,2023,Western Plains,2000,2019,2020,2022,9693,1393,101
+2023|Great Lakes,Future years + held-out states,2023,Great Lakes,2000,2019,2020,2022,9733,1342,127
+2024|All states,Future years,2024,All states,2000,2020,2021,2023,13071,1656,473
+2024|North Central,Future years + held-out states,2024,North Central,2000,2020,2021,2023,9514,1192,133
+2024|Central East,Future years + held-out states,2024,Central East,2000,2020,2021,2023,9292,1170,132
+2024|Western Plains,Future years + held-out states,2024,Western Plains,2000,2020,2021,2023,10184,1341,93
+2024|Great Lakes,Future years + held-out states,2024,Great Lakes,2000,2020,2021,2023,10223,1265,115
